@@ -1,4 +1,4 @@
-# Project Description: Forces Unite Website
+# Forces Unite Website
 The Forces Unite website is a platform designed to bring gamers together, form groups, and connect over their favorite gaming interests. 
 
 # Goals
