@@ -7,7 +7,7 @@ Make sure to include the following when adding new notes:
 - Agenda (what we want to discuss/figure out)
 - Outcomes
 
-### 08/28/2023
+## 08/28/2023
 Date: 08/28/2023
 Attendees:
 - Aaron
