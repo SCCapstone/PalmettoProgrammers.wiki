@@ -8,7 +8,7 @@ Make sure to include the following when adding new notes:
 - Outcomes
 
 ## 08/28/2023
-Date: 08/28/2023
+Date: 08/28/2023  
 Attendees:
 - Aaron
 - Ethan
@@ -17,10 +17,10 @@ Attendees:
 - James
 
 Agenda:
-We wanted to discuss what technologies we wanted to use or investigate, talk about previous experience with different technologies, assign roles to members, discuss possible application features, and other miscellaneous information.
+We wanted to discuss what technologies we wanted to use or investigate, talk about previous experience with different technologies, assign roles to members, discuss possible application features, and other miscellaneous information.  
 
-Outcomes:
-Team Name: Palmetto Programmers
+Outcomes:  
+Team Name: Palmetto Programmers  
 Technology we want to use:
 - JavaScript and React for front end
 - Asp.net backend
