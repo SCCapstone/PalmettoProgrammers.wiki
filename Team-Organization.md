@@ -1,24 +1,44 @@
-Welcome to the PalmettoProgrammers wiki!
+# Team members and contact information
 
-Here are the roles created at our first official meeting. These are subject to change, as the need arises.
+              
+1. Name: Ethan Adams        Email: epadams@email.sc.edu
+2. Name: Aaron Keys         Email: alkeys@email.sc.edu
+3. Name: Evan Scales        Email: escales@email.sc.edu
+4. Name: Jackson Williams   Email: JRW30@email.sc.edu
+5. Name: James Pretorius    Email: pretorj@email.sc.edu
 
-Ethan: Master of Front end & Submits 
 
-Aaron: Master of Back end & scribe 
 
-Evan: Scrum Master & edit the schedule and deadlines 
+***
+# Roles
 
-James: Research stuff & review git stuff and “untangle mess” 
+Below are the roles created at our first official meeting, which are subject to change, as the need arises.
 
-Jackson: Tester/Make sure the code runs well and produces the expected output.
+Ethan: Master of Front end
 
-The following are related to the organization of the wiki and the numbers are connected to the corresponding directions at: https://github.com/orgs/SCCapstone/projects/15?pane=issue&itemId=37165024
+Aaron: Master of Back end 
 
-2. I created the schedule of everyone's classes, which now has to be updated. We're waiting to hear back on possible changes at this time, but for now we will set the weekly meeting time for 10:00 AM on Monday every week. 
+Evan: Scrum Master
 
-3. We will be using the discord chat server that I've already invited everyone to. There are different channels for different purposes. 
+James: Researcher
 
-4. Everyone should check the server messages on discord at least once a day. If I (Aaron only) haven't responded to a question asked to me within 12 hours, feel free to text me at the number previously distributed to the group. 
+Jackson: Tester
 
-*NOTE* Attached to this post are the notes taken from our first meeting.
+***
+
+# Scheduled Meeting Times
+
+The schedule has been created for everyone's classes, which now has to be updated. We're waiting to hear back on possible changes at this time, but for now we will set the weekly meeting time for 10:00 AM on Monday every week. 
+
+
+***
+
+# Chat Service
+We will be using the discord chat server that I've already invited everyone to. There are different channels for different purposes. 
+
+
+# Message Checking Frequency
+Everyone should check the server messages on discord at least once a day. If I (Aaron only) haven't responded to a question asked to me within 12 hours, feel free to text me at the number previously distributed to the group. 
+
+## *NOTE* Attached to this post are the notes taken from our first meeting.
 [CSCE 490 notes for group meeting 1.docx](https://github.com/SCCapstone/PalmettoProgrammers/files/12469360/CSCE.490.notes.for.group.meeting.1.docx)
