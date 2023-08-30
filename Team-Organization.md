@@ -40,5 +40,5 @@ We will be using the discord chat server that I've already invited everyone to. 
 # Message Checking Frequency
 Everyone should check the server messages on discord at least once a day. If I (Aaron only) haven't responded to a question asked to me within 12 hours, feel free to text me at the number previously distributed to the group. 
 
-## *NOTE* Attached to this post are the notes taken from our first meeting.
+## Notes taken from our first meeting.
 [CSCE 490 notes for group meeting 1.docx](https://github.com/SCCapstone/PalmettoProgrammers/files/12469360/CSCE.490.notes.for.group.meeting.1.docx)
