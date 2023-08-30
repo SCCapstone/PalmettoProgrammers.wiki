@@ -30,5 +30,5 @@ Message Checking Frequency: Daily. Reach out via text if no response within 12 h
 
 ***
 
-# Notes taken from our first meeting.
+# Notes From First Meeting
 [CSCE 490 notes for group meeting 1.docx](https://github.com/SCCapstone/PalmettoProgrammers/files/12469360/CSCE.490.notes.for.group.meeting.1.docx)
