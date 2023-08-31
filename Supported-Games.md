@@ -1,0 +1,17 @@
+# **Competitve**
+Mostly FPS games.
+
+1. Rainbow Six Siege
+2. Fortnite
+3. Overwatch 2
+4. CS:Go
+5. Valorant
+6. Call of Duty MW2/Warzone 2.0
+# **RPG/Noncompetitve**
+Alternatives for people looking for more teamwork without competition.
+
+1. Baldur's Gate 3
+2. Destiny 2
+3. Diablo 4 
+4. GTFO
+
