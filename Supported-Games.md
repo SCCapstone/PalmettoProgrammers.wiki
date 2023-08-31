@@ -7,7 +7,7 @@ Mostly FPS games.
 4. CS:Go
 5. Valorant
 6. Call of Duty MW2/Warzone 2.0
-# **RPG/Noncompetitve**
+# **RPG/Noncompetitive**
 Alternatives for people looking for more teamwork without competition.
 
 1. Baldur's Gate 3
