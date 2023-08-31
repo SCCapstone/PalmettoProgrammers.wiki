@@ -28,4 +28,3 @@ Chat Service: Discord server
 
 Message Checking Frequency: Daily. Reach out via text if no response within 12 hours
 
-***
