@@ -1,14 +1,11 @@
-# Team Meeting Notes
-
-## Format for Notes
+# Format for Notes
 Make sure to include the following when adding new notes:
-- Date
+- Date (put this in the section header)
 - Attendees
 - Agenda (what we want to discuss/figure out)
 - Outcomes
 
-## 08/28/2023
-Date: 08/28/2023  
+# 08/28/2023  
 Attendees:
 - Aaron
 - Ethan
@@ -23,7 +20,7 @@ Outcomes:
 Team Name: Palmetto Programmers  
 Technology we want to use:
 - JavaScript and React for front end
-- Asp.net backend
+- ASP.NET backend
 - PostgreSQL and Azure
 
 Application features etc.:
@@ -34,7 +31,7 @@ Application features etc.:
 - Offline/online feature
 - Searching features
 - Need messaging/forum
-- Learn websockets for the live chat?
+- Learn web sockets for the live chat?
 - Favorite games for players
 - Location of servers (US East)
 - Accounts and account creation (looks)
@@ -45,7 +42,7 @@ Application features etc.:
 - What does the group look like?
 - It will have to have a messaging list/system of some sort.
 - C# dictionary for key being the name of the friend on their list and an arraylist for the messages.
-- Start on the backend asp.net API first and work on the graphic design after
+- Start on the backend ASP.NET API first and work on the graphic design after
 
 Roles:
 - Ethan: Master of Front end/Submits
