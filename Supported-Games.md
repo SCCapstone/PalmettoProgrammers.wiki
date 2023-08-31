@@ -1,4 +1,4 @@
-# **Competitve**
+# **Competitive**
 Mostly FPS games.
 
 1. Rainbow Six Siege
