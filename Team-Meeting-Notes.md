@@ -52,3 +52,13 @@ Roles:
 - Jackson: Tester
 
 This week: submit teams and form (Ethan is going to submit)
+
+# 09/05/2023  
+Attendees:
+Agenda:
+- Discuss recently opened and closed issues
+- Share findings from any intial light research
+- Discuss next milestone (User personas and stories)
+- Start creating weekly reports
+- Braintstorm any other issues we can create and start work on
+Outcomes:
