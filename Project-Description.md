@@ -20,7 +20,7 @@ Some high-level features and their descriptions
      - Define member roles
      - Designate a group leader to manage permissions, member invites, and group profile
 3. Messaging
-     - Implement messaging between users to allow for quick communicaiton
+     - Implement messaging between users to allow for quick communication
 4. Account Management
      - Allow users to create accounts, customize profiles, and manage their preferences
 5. Profiles
@@ -34,10 +34,9 @@ Some high-level features and their descriptions
      - Allow users to leave comments on other users profiles, group pages, and posts
 
 # Platform
+The project should be platform agnostic; it will be a website. Different browsers such as Chrome, Firefox, Edge, and Safari will need to be tested, as well as mobile versions.  
 The project will be developed using the following technologies:
-* UI: React
+* User Interface: React
 * Backend: ASP.NET
 * Database: PostgreSQL
 * Hosting: Azure
-
-
