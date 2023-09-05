@@ -131,3 +131,8 @@ Outcomes:
 - Next week we’ll do the low-fi
 
 # 09/11/2023
+Attendees:
+
+Agenda:
+
+Outcomes:
