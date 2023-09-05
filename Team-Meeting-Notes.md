@@ -55,6 +55,11 @@ This week: submit teams and form (Ethan is going to submit)
 
 # 09/05/2023  
 Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
 
 Agenda:
 - Discuss recently opened and closed issues
@@ -64,3 +69,65 @@ Agenda:
 - Braintstorm any other issues we can create and start work on
 
 Outcomes:
+- How are we going to do the code with Mac, Linux, and Windows OS?
+- Weekly report bundle last weeks work, which is due this week. 
+- NPM for react? (package manager for JavaScript)
+- Issues we created and closed.
+- - Project description
+- Any other high-level features we want.
+- Merge account management/profile
+- Every competitor app are all mobile apps, because they’re console players that may not have a pc. If you want to support console players, make a mobile app.
+- What’s our market? Focus on indie games? 
+- You don’t have to do steam support. Allow users to put what store or game platform they use to be linked under the profile, including your riot/steam id.
+- Are we looking for communities? Is it specific game centered or more general?
+- Research game ticket on github.
+- - Add specific roles to games and associate them.
+- - Roles in games. We’ll have to support specific games.
+- Target specific platforms.
+- Don’t launch the game from the website.
+- Sign in with steam uses php.
+- Focus on PC
+- Finding teammates to play immediately or a general interest who want to play on the weekend.
+- - Should make it general/long term
+- Add a commending system. (reputable)
+- Write personas to think about this more.
+- Do we want to make a friend app or a game app.
+- More casual vs more competitive. 
+- - Rank on the game could be posted/skill level
+- Parsec low latency screen share.
+- Think of niche markets and more open ended.
+- Let the user choose how to use it.
+- Focus on personas before we design the app!
+- Create an alternative friend finder.
+- Look at the users library and take their meta data.
+- If they like specific genres of game.
+- Do a search with a bunch of users with their name, interests, etc. There would be tiles of the users.
+- Get rid of the 50% kick.
+- This week:
+- - Personas
+- - - One who plays a lot. Tyler Tryhard
+- - - Plays moderate amount. Gary Gamer
+- - - Plays casually. Casual Casey. Just Dance game. 
+- - Learn React
+- - Research ASP.Net
+- - 9 user stories. 3 different stories or three features/goals they want out of the website. 
+- Meet next Monday at 10:00 remotely on discord.
+- Users can search for groups and users
+- Is this group centered around a person you’re looking for. 
+- The group is looking for this type of player based on the game.
+- They can make posts for looking for team member
+- Would the group have a page.
+- Public and Private groups.
+- Private won’t be able to view the private.
+- Are we doing it right now or get together for later?
+- Time zones?
+- Image, name, and backstory for each persona
+- 3 people to make the users
+- All of us make 3 stories each.
+- Ethan, Jackson, and Evan, doing personas.
+- Project description. If the teacher is looking at it. 
+- After Sept. 10th don’t change the project description until he gives us the grade.
+- Header, navigation, user profile on the right.
+- Next week we’ll do the low-fi
+
+# 09/11/2023
