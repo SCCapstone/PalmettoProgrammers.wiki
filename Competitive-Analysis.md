@@ -1,3 +1,5 @@
+Note: @jbytes1027 created this wiki page. When I (@epadams) updated the page name because of a typo it does not show his edits anymore for some odd reason.
+
 ## Summary of Common Features
 Most of the competing products share a similar base set of features. Below is a list of features to think about.
 - User account Info: A username, Email, and Password
