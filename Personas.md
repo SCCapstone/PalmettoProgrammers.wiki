@@ -11,7 +11,7 @@ Professional Title: Site Reliability Engineer
 
 Favorite Games: CS:GO, Insurgency
 
-Gary Gamer, a no-nonsense individual, finds himself balancing a high demanding job with the responsibilities of a family. Married and a father of three kids, his time is precious. Still amidst his busy life, he manages to indulge in his passion for gaming. However, he's had enough (not finished yet)
+Gary Gamer, a no-nonsense individual, finds himself balancing a high demanding job with the responsibilities of a family. Married and a father of three kids, his time is precious. Still amidst his busy life, he manages to indulge in his passion for gaming. However, he's had enough of the unpredictability of online matchmaking services. 
 
 # Terry Tryhard
 
