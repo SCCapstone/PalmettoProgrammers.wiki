@@ -9,6 +9,8 @@ Education: Computer Science @ College of Charleston
 
 Professional Title: Site Reliability Engineer
 
+Favorite Games: CS:GO, Insurgency
+
 # Terry Tryhard
 
 # Casual Casey
