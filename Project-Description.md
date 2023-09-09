@@ -23,14 +23,13 @@ Some high-level features and their descriptions
      - Implement messaging between users to allow for quick communication
 4. Account Management
      - Allow users to create accounts, customize profiles, and manage their preferences
-5. Profiles
      - Allow users to commend or rate each other based on their interactions and behavior
      - Allow users to mark their favorite games
      - Allow users to mark skill level, and role/play style for their favorite games
-6. Posts
+5. Posts
      - Allow users to create posts to groups they are a part of
      - Allow users to view and react to posts
-7. Comments
+6. Comments
      - Allow users to leave comments on other users profiles, group pages, and posts
 
 # Platform
