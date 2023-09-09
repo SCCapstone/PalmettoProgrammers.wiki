@@ -28,4 +28,6 @@ Professional Title: Student/Barista
 
 Favorite Games: Destiny 2, Baldur's Gate III
 
-Casual Casey is currently completing her undergraduate in chemistry and works as a barista to earn some money for herself. In her free time, she likes to play casual, cooperative games. When she sometimes plays other games decided by matchmaking, she sometimes ends up with teammates that are either rude or toxic. She is looking for a way to find others to play with that have similar temperaments and schedules like hers.
+Casual Casey is currently completing her undergraduate in chemistry and works as a barista to earn some money for herself. In her free time, she likes to play casual, cooperative games. When she sometimes plays other games decided by matchmaking, she sometimes ends up with teammates that are either rude or toxic.
+
+Goal: She is looking for a way to find others to play with that have similar temperaments and schedules like hers.
