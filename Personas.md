@@ -16,3 +16,16 @@ Gary Gamer, a no-nonsense individual, finds himself balancing a high demanding j
 # Terry Tryhard
 
 # Casual Casey
+![](https://images.generated.photos/7ShYW9CPxi3YIAEsoPzyVZ48SGwmnjQHG92MTE9_69c/rs:fit:512:512/wm:0.95:sowe:18:18:0.33/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy92M18w/NDUxNDY2LmpwZw.jpg)
+
+Age: 20
+
+Income: $5000
+
+Education: Chemistry @ University of South Carolina
+
+Professional Title: Student/Barista
+
+Favorite Games: Destiny 2, Baldur's Gate III
+
+Casual Casey is currently completing her undergraduate in chemistry and works as a barista to earn some money for herself. In her free time, she likes to play casual, cooperative games. When she sometimes plays other games decided by matchmaking, she sometimes ends up with teammates that are either rude or toxic. She is looking for a way to find others to play with that have similar temperaments and schedules like hers.
