@@ -16,8 +16,7 @@ Gary Gamer, a no-nonsense individual, finds himself balancing a high demanding j
 Gary's main goal is to streamline his gaming experience and make the most of his limited free time. With doing so, he is determined to build a reliable network of gamers he can play with whenever he is free. This network would not only enhance the quality of his gaming sessions but also create lasting connections with like-minded players.
 
 # Terry Tryhard
-![]
-(https://images.generated.photos/5B_nP0hs_kAjA1lDjprK6z3hTukSXp85fqt4ATBZ4-Y/rs:fit:512:512/wm:0.95:sowe:18:18:0.33/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy90cmFu/c3BhcmVudF92My92/M18wNzM2NDQzLnBu/Zw.png)
+![](https://images.generated.photos/5B_nP0hs_kAjA1lDjprK6z3hTukSXp85fqt4ATBZ4-Y/rs:fit:512:512/wm:0.95:sowe:18:18:0.33/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy90cmFu/c3BhcmVudF92My92/M18wNzM2NDQzLnBu/Zw.png)
 
 Age: 25
 
