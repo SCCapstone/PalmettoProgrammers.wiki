@@ -28,7 +28,7 @@ Professional Title: Editor
 
 Favorite Games: Rainbow Six Siege, Valorant
 
-Terry Tryhard has been playing competitive video games ever since he can remember. Winning against his oppenents is the only joy Terry gets from gaming. He spends most of his time gaming since he works from home and his job is not demanding of him. When Terry games, he takes it seriously. Many of Terry's friends refuse to play with him due to his, sometimes, toxic behavior. Therefore, Terry struggles finding teammates from in-game matchmaking to keep up with his level of skill and commitment.
+Terry Tryhard has been playing competitive video games ever since he can remember. Winning against his opponents is the only joy Terry gets from gaming. He spends most of his time gaming since he works from home and his job is not demanding of him. When Terry games, he takes it seriously. Many of Terry's friends refuse to play with him due to his, sometimes, toxic behavior. Therefore, Terry struggles finding teammates from in-game matchmaking to keep up with his level of skill and commitment.
 
 Terry's goal is to find equally competitive teammates who can destroy the opposing team. All Terry needs is a small group of reliable teammates who are able to meet at scheduled times.
 
