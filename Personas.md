@@ -16,6 +16,22 @@ Gary Gamer, a no-nonsense individual, finds himself balancing a high demanding j
 Gary's main goal is to streamline his gaming experience and make the most of his limited free time. With doing so, he is determined to build a reliable network of gamers he can play with whenever he is free. This network would not only enhance the quality of his gaming sessions but also create lasting connections with like-minded players.
 
 # Terry Tryhard
+![]
+(https://images.generated.photos/5B_nP0hs_kAjA1lDjprK6z3hTukSXp85fqt4ATBZ4-Y/rs:fit:512:512/wm:0.95:sowe:18:18:0.33/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy90cmFu/c3BhcmVudF92My92/M18wNzM2NDQzLnBu/Zw.png)
+
+Age: 25
+
+Income: $40,000
+
+Education: Communications @ Coastal Carolina Univeristy
+
+Professional Title: Editor
+
+Favorite Games: Rainbow Six Siege, Valorant
+
+Terry Tryhard has been playing competitive video games ever since he can remember. Winning against his oppenents is the only joy Terry gets from gaming. He spends most of his time gaming since he works from home and his job is not demanding of him. When Terry games, he takes it seriously. Many of Terry's friends refuse to play with him due to his, sometimes, toxic behavior. Therefore, Terry struggles finding teammates from in-game matchmaking to keep up with his level of skill and commitment.
+
+Terry's goal is to find equally competitive teammates who can destroy the opposing team. All Terry needs is a small group of reliable teammates who are able to meet at scheduled times.
 
 # Casual Casey
 ![](https://images.generated.photos/7ShYW9CPxi3YIAEsoPzyVZ48SGwmnjQHG92MTE9_69c/rs:fit:512:512/wm:0.95:sowe:18:18:0.33/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy92M18w/NDUxNDY2LmpwZw.jpg)
