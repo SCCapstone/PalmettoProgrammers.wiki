@@ -11,7 +11,7 @@ Professional Title: DevOps Engineer
 
 Favorite Games: CS:GO, Insurgency
 
-Gary Gamer, a no-nonsense individual, finds himself balancing a high demanding job with the responsibilities of a family. Married and a father of two young kids, his time is precious. Still amidst his busy life, he manages to indulge in his passion for gaming. However, he's had enough of the unpredictability of online matchmaking services. 
+Gary Gamer, a no-nonsense individual, finds himself balancing a high demanding job with the responsibilities of a family. Married and a father of two young kids, his time is precious. Still amidst his busy life, he manages to indulge in his passion for gaming. However, he's had enough of the unpredictability of online matchmaking services. (Not finished)
 
 # Terry Tryhard
 
