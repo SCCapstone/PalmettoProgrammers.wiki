@@ -134,5 +134,10 @@ Outcomes:
 Attendees:
 
 Agenda:
+- Go over our new personas
+- Go over weekly report (09/10/23)
+- Narrow down our top 9 user stories
+- Discuss recent discussions (Gamer Discover, User Stats)
+- Discuss next milestone (Design)
 
 Outcomes:
