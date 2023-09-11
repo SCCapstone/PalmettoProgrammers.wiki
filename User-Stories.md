@@ -11,4 +11,4 @@
 # Casual Casey
 - As Casey, being able to message people is a must because I want to be able to communicate with my friends immediately.
 - As Casey, I want to be able to share events my friends and I are having to allowing other players to join us.
-- As Casey, I want to be able to share any artwork I create related to Animal Crossing.
+- As Casey, I want to be able to share any artwork I create related to Animal Crossing so that my friends can see it.
