@@ -132,6 +132,11 @@ Outcomes:
 
 # 09/11/2023
 Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
 
 Agenda:
 - Go over our new personas
@@ -141,3 +146,31 @@ Agenda:
 - Discuss next milestone (Design)
 
 Outcomes:
+- These 9 stories should be the ones we know for sure we’re going to do.
+- What are the users features we want in the app?
+- We’re going through persona and stories.
+- Selected the top 3 stories for each persona.
+- Fix “specific section” and typo in stories.
+- We’ll have to dig in a bit about how we decide to find friends or whether we synchronize with other 
+  applications or if we want to do an email invitation or through a recommendation.
+- We agree about stop adding players.
+- We’re good on low-fi, but it would be good to get it started this week.
+- What does the team feature do?
+  * Quickly chat with my group mates.
+  * Consistent group of people to play with
+  * Schedule meetings
+- We’ll make an issue to revamp the top 9 stories on wiki.
+- Design next week.
+- Draw the app out on paper. Diagram it out at some point.
+- Evan will make some issues.
+- All roughly sketch it out. Then we can work out the official design from there.
+- Discuss Gamer Discovery
+  * Search for users and groups.
+  * Users-filter off age, interests, fav games, tagging system, time-zone, playtimes, skill level 
+    (low/beginner, intermediate, pro).
+  * Tags like RPG tag? Or tags like on Instagram/twitter (#roblox tag) #2v2 #speicalmode
+  * The post feature will have the users and groups as the same function. It’s customizable. You’re searching 
+    for a group of 1.
+  * Check out Gamerlink app screenshots.
+  * Group drop listing.
+  * Member types: Leader, moderator, group member. Moderator and above can post.
