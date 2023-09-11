@@ -37,7 +37,7 @@ Terry's goal is to find equally competitive teammates who can destroy the opposi
 
 Age: 20
 
-Income: $5000
+Income: $5,000
 
 Education: Chemistry @ University of South Carolina
 
@@ -45,6 +45,6 @@ Professional Title: Student/Barista
 
 Favorite Games: Destiny 2, Baldur's Gate III
 
-Casual Casey is currently completing her undergraduate in chemistry and works as a barista to earn some money for herself. In her free time, she likes to play casual, cooperative games. When she sometimes plays other games decided by matchmaking, she sometimes ends up with teammates that are either rude or toxic.
+Casual Casey is currently completing her undergraduate in chemistry and works as a barista to earn some money for herself. In her free time, she likes to play casual, cooperative games. She usually plays with her friends or roommate, but wants to use online matchmaking to meet new people to play with. However, due to the nature of matchmaking, she sometimes ends up with teammates that are either rude or toxic.
 
 Casey's goal is to find a way to find others to play with that have similar temperaments and schedules like hers. This would make her experience when gaming more enjoyable.
