@@ -174,3 +174,18 @@ Outcomes:
   * Check out Gamerlink app screenshots.
   * Group drop listing.
   * Member types: Leader, moderator, group member. Moderator and above can post.
+
+# 09/18/2023
+Attendees:
+- 
+- 
+- 
+- 
+- 
+
+Agenda:
+- Go over our Low-Fi UIs
+- Go over weekly report (09/17/23)
+- Narrow down our UI
+- Discuss recent discussions
+- Discuss next milestone
