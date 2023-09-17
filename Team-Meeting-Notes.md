@@ -176,13 +176,8 @@ Outcomes:
   * Member types: Leader, moderator, group member. Moderator and above can post.
 
 # 09/18/2023
-Attendees:
-- 
-- 
-- 
-- 
-- 
 
+Attendees:
 Agenda:
 - Go over our Low-Fi UIs
 - Go over weekly report (09/17/23)
