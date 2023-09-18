@@ -183,4 +183,4 @@ Agenda:
 - Go over weekly report (09/17/23)
 - Narrow down our UI
 - Discuss recent discussions
-- Discuss next milestone
+- Discuss next milestones (Research & Requirements)
