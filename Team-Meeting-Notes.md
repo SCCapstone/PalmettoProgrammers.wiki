@@ -171,12 +171,17 @@ Outcomes:
   * Tags like RPG tag? Or tags like on Instagram/twitter (#roblox tag) #2v2 #speicalmode
   * The post feature will have the users and groups as the same function. It’s customizable. You’re searching 
     for a group of 1.
-  * Check out Gamerlink app screenshots.
+  * Check out GamerLink app screenshots.
   * Group drop listing.
   * Member types: Leader, moderator, group member. Moderator and above can post.
 
 # 09/18/2023
 Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
 
 Agenda:
 - Go over our Low-Fi UIs
@@ -184,3 +189,33 @@ Agenda:
 - Narrow down our UI
 - Discuss recent discussions
 - Discuss next milestones (Research & Requirements)
+
+Outcomes: 
+- Use google draw to do UI.
+- Figma free for students on UI.
+- Big companies use Figma.
+- Ethan’s going to put react code in his own branch.
+- Found signal r for live chat with asp.net. Evan’s going to make a test project. He designed a database project for that. Set up a login input too.
+- Ethan will help with the front-end stuff.
+- If anyone wants to clone to repo and tries to run it, you can sign up but to connect to the database look up the old issue for PostgreSQL. You have to 
+  use the old commands to set up the PostgreSQL stuff.
+- Wednesday 5:30 Thomas Cooper Library in one of the Technology Room. (4th floor)
+- Going over feedback for Personas Milestone.
+- Next Milestone is Research and Requirements
+- Discussed package manager on requirements.
+- Do we want to do the same project or something similar that relates to our site?
+    - Look up a full stack application
+    - Milestone: authentication, databases, react, CSS, etc.
+- We will all create a TODO application.
+- Todo app will interact with the database.
+- Don’t worry about C# etc. 
+- Folders on GitHub will have our react and API
+- For react redux, it adds another level of complexity. It changes how you store stuff. It’s a way of managing data that James found super helpful. Found 
+  it hard to build a huge front end without it.
+- Should we learn typescript? 
+- The difference is defining objects.
+- Stick with JavaScript
+- Fullstackopen.com for learning all things react and JavaScript and frontend. It’s separated into modules.
+- We want to focus on the web part of ASP.NET.
+- Web chat demo of Evan’s to get an understanding of ASP.NET.
+- When Evan and Ethan finish, they plan to post it in discord.
