@@ -219,3 +219,18 @@ Outcomes:
 - We want to focus on the web part of ASP.NET.
 - Web chat demo of Evan’s to get an understanding of ASP.NET.
 - When Evan and Ethan finish, they plan to post it in discord.
+
+# 09/20/2023
+Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
+
+Agenda:
+- Discuss our design
+- Everyone have the same understanding of our design
+
+Outcomes: 
+- Drew on a whiteboard designing our main pages
