@@ -234,3 +234,17 @@ Agenda:
 
 Outcomes: 
 - Drew on a whiteboard designing our main pages
+
+# 09/25/2023
+Attendees:
+- 
+- 
+- 
+- 
+- 
+
+Agenda:
+- 
+
+Outcomes: 
+- 
