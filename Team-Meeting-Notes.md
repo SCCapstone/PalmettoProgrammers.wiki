@@ -244,7 +244,7 @@ Attendees:
 - 
 
 Agenda:
-- 
+- Go over any started Figma pages
 
 Outcomes: 
 - 
