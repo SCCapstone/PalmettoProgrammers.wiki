@@ -8,6 +8,7 @@ Mostly FPS games.
 5. Valorant
 6. Call of Duty MW2/Warzone 2.0
 7. Insurgency: Sandstorm
+8. Insurgency
 # **RPG/Noncompetitive**
 Alternatives for people looking for more teamwork without competition.
 
