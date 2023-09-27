@@ -236,9 +236,6 @@ Outcomes:
 - Drew on a whiteboard designing our main pages
 
 # 09/27/2023
-Agenda:
-- Go over any Figma pages
-
 Attendees:
 - Aaron
 - Ethan
