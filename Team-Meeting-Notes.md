@@ -235,7 +235,59 @@ Agenda:
 Outcomes: 
 - Drew on a whiteboard designing our main pages
 
-# 09/25/2023
+# 09/27/2023
 Agenda:
-- Go over any started Figma pages
+- Go over any Figma pages
 
+Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
+
+Agenda:
+- Discuss our Hi-Fi design Figma pages and the needed changes
+- Everyone has the same understanding of our design
+
+Outcomes: 
+- Gave everyone an idea of what we'll need to do next
+
+- Users create posts (craigs list or job post)
+- User is asking other players to play with them.
+- User is like I want this type of player to play with me.
+- The other users look through posts, where they’d go to a game they have in mind and select what game/several games and display them.
+- Select your filters
+- It shows all the post from other users.
+- A group or user can look for people. It doesn’t matter which it is.
+- The looking for post the user is going to be able to post I want to be able to play fortnight at this time.
+- I’m at the us east server. For communication put mic or something.
+- A group of fortnight players are looking to join a squad or a singular fortnight player who’s looking to find the other player.
+- It could be a group of two fortnight players looking for two more.
+- #needOne #need1
+- I just want one other teammate which would be the way to search for players.
+- It may not have to be a game. It could be a genre. We can look at this.
+- Every post should have a time. (not wanting to play with players in 2 days if you’re wanting to play tonight).
+- Tags can be open ended. #maleGamerGroup. #Dusk2 for CSGO. #Deathmatch for CSGO
+- The player’s tab is going to be basically worthless; you’re going to be looking for players for who you know, and the discovery players will be 
+  in the post tab.
+- As an aside. We need to replace CSGO to CS2
+- We’re not going to have supported games anymore. The looking for post title is going to be the name of the game they’re playing. 
+- When you make an LFG post, it’ll be the tag of the games. It’ll start some of the games beforehand. 
+- If someone hasn’t done the game before, they can easily create the game.
+- Create posts, groups, tags, games.
+- Create page you should be able to put your looking for post, groups…
+- User Ebay or a job post site for inspiration.
+- [Work From Home Jobs | Monster.com](https://www.monster.com/jobs/q-work-from-home-jobs?page=1&so=p.h.p) possibly?
+- Create page is going to be all the filters and will have all the customization. Everything you see on the card will be modified and put on the 
+  create page. Time, description, whether you want a mic, way to add tags. Title is going to be the name of the game. Search box and start typing.
+- We want it kind of like search games in discovery.
+- Creating games and tags will be simple; one or two textboxes.
+- Input more would be groups and posts.
+- I’ll need to create a looking for posts.
+- Home tab
+- Free SVG images, no attributes, for the three dots in the social page.
+- Create a wiki for our hi-fi pages. Everyone will put their own pages.
+- Drag and drop to the wiki images.
+- https://capstone.cse.sc.edu/milestone/website/#i-built-a-webapp for home. Go to a website and change it to describe what it’s about. Do a few 
+  sentences and do lorem ipsum. After a few sentences this is the forces unite game site where gamers find gamers lorem ipsum.
