@@ -23,13 +23,17 @@ Here, users can quickly find other players looking to game, groups, and other us
 
 Here, users can quickly 
 
+# Post Page
+
+# Group Page
+
+# User Profile Page
+
+Here, users can view information about other users and themselves. Users can get to their own profile by clicking their avatar on our header. Users can view other user pages by clicking on usernames on tiles in our Discovery/Social pages. 
+
 # Chat Page
 Here, users can send messages to users looking to game, their groups, as well as individual users. This page can be accessed in a few different ways, with the social page being the primary way. 
 
 # Home Page
 
-# User Profile Page
-
-# Group Page
-
-# Post Page
+Here, users can learn about the purpose and functionality of our site. This page can be easily accessed by clicking the 'Home' tab.
