@@ -7,10 +7,12 @@
 
 # Sign Up Page
 ![SignUp](https://github.com/SCCapstone/PalmettoProgrammers/assets/70162138/86d42e98-8cf4-4140-bcc4-9a206bc0195c)
+
 Here, users can create an account for Forces Unite. This allows them the ability to create 'looking for' posts, and message other users on the site. If a user is not currently signed in they can easily access this page by clicking 'Sign Up' in our header.
 
 # Sign In Page
 ![SignIn](https://github.com/SCCapstone/PalmettoProgrammers/assets/70162138/0144580e-03c9-41f2-a97c-9774aa2c70b4)
+
 Here, users can sign in to Forces Unite. This allows them the ability to create 'looking for' posts, and message other users on the site. If a user is not currently signed in they can easily access this page by clicking 'Sign In' in our header.
 
 # Discovery Page
