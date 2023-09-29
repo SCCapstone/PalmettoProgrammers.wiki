@@ -17,11 +17,11 @@ Here, users can sign in to Forces Unite. This allows them the ability to create 
 
 # Discovery Page
 
-Here, users can quickly find other players looking to game, groups, and other users that are known to be on the site. This page can be easily accessed by clicking the 'Discovery' tab on our header. Users are able to select filters to find the right user/group for their needs. 
+Here, users can quickly find other players looking to game, groups, and other users that are known to be on the site. This page can be easily accessed by clicking the 'Discovery' tab on our header. Users are able to select filters to find the right user/group for their needs. Users will see posts, groups, and other users separately (i.e. users can't discover groups and posts at the same time). Clicking on usernames/group names/post titles will bring the user to the respective page. 
 
 # Social Page
 
-Here, users can quickly 
+Here, users can quickly view the posts that they have created, post which they have joined a chat for, groups they are a part of, and chats with individual users. This page can be easily accessed by clicking the 'Social' page in our header. Users will see posts, groups, and other users separately (i.e. users can't see groups and posts at the same time). Clicking on usernames/group names/post titles will bring the user to the respective page. 
 
 # Post Page
 
