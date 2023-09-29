@@ -17,11 +17,16 @@ Here, users can sign in to Forces Unite. This allows them the ability to create 
 
 # Discovery Page
 
-# Chat Page
-
-# Home Page
+Here, users can quickly find other players looking to game, groups, and other users that are known to be on the site. This page can be easily accessed by clicking the 'Discovery' tab on our header. Users are able to select filters to find the right user/group for their needs. 
 
 # Social Page
+
+Here, users can quickly 
+
+# Chat Page
+Here, users can send messages to users looking to game, their groups, as well as individual users. This page can be accessed in a few different ways, with the social page being the primary way. 
+
+# Home Page
 
 # User Profile Page
 
