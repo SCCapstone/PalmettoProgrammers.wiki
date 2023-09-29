@@ -28,6 +28,8 @@ Here, users can quickly view the posts that they have created, post which they h
 # Group Page
 
 # User Profile Page
+<img width="426" alt="User Profile" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/384e155a-8960-4724-87b2-2674ccf0d934">
+<img width="427" alt="user profile 2" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/17d385fe-a415-49fb-8552-862146404f42">
 
 Here, users can view information about other users and themselves. Users can get to their own profile by clicking their avatar on our header. Users can view other user pages by clicking on usernames on tiles in our Discovery/Social pages. 
 
