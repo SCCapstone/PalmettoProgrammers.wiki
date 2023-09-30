@@ -38,7 +38,9 @@ Here, users can view general information about a group of other users who share 
 Here, users can view information about other users and themselves. Users can get to their own profile by clicking their avatar on our header. Users can view other user pages by clicking on usernames on tiles in our Discovery/Social pages. When viewing another profile, users will be given the options to send a message or a friend request. 
 
 # Chat Page
-Here, users can send messages to users looking to game, their groups, as well as individual users. This page can be accessed in a few different ways, with the social page being the primary way. 
+<img width="800" alt="Chat" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/50090107/4b4e3a4a-02ac-424f-b668-87d153e472c3">
+
+Here, users can send messages to users looking to game, their groups, as well as individual users. Being in a chat is functionally what if means to be in a group, chat, or post. This page can be accessed in a few different ways, with the social page being the primary way. The chats for posts, groups, and users will differ by their displayed cards and maybe a couple of side elements below the card. The Leave button here would remove the user from the post post.
 
 # Home Page
 
