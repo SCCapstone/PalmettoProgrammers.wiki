@@ -26,12 +26,15 @@ Here, users can quickly view the posts that they have created, post which they h
 # Post Page
 
 # Group Page
+<img width="540" alt="Group page" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/42aa24c8-5d9e-4716-8b17-c455d7beeec0">
+
+Here, users can view general information about a group of other users who share common interests. Users are able to review the group, request to join, or view the members that are in the group. Groups can also have specific tags so they are easier to search for (clicking the tag will show you other groups with same tag). 
 
 # User Profile Page
 <img width="426" alt="User Profile" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/384e155a-8960-4724-87b2-2674ccf0d934">
 <img width="427" alt="user profile 2" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/17d385fe-a415-49fb-8552-862146404f42">
 
-Here, users can view information about other users and themselves. Users can get to their own profile by clicking their avatar on our header. Users can view other user pages by clicking on usernames on tiles in our Discovery/Social pages. 
+Here, users can view information about other users and themselves. Users can get to their own profile by clicking their avatar on our header. Users can view other user pages by clicking on usernames on tiles in our Discovery/Social pages. When viewing another profile, users will be given the options to send a message or a friend request. 
 
 # Chat Page
 Here, users can send messages to users looking to game, their groups, as well as individual users. This page can be accessed in a few different ways, with the social page being the primary way. 
