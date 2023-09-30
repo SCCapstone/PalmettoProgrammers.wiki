@@ -16,8 +16,9 @@ Here, users can create an account for Forces Unite. This allows them the ability
 Here, users can sign in to Forces Unite. This allows them the ability to create 'looking for' posts, and message other users on the site. If a user is not currently signed in they can easily access this page by clicking 'Sign In' in our header.
 
 # Discovery Page
+<img width="800" alt="Discover" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/50090107/78daac0f-5729-4743-b5c5-55caa074fa05">
 
-Here, users can quickly find other players looking to game, groups, and other users that are known to be on the site. This page can be easily accessed by clicking the 'Discovery' tab on our header. Users are able to select filters to find the right user/group for their needs. Users will see posts, groups, and other users separately (i.e. users can't discover groups and posts at the same time). Clicking on usernames/group names/post titles will bring the user to the respective page. 
+Here, users can quickly find other players looking to game, groups, and other users that are known to be on the site. This page can be easily accessed by clicking the 'Discovery' tab on our header. Users are able to select filters to find the right user/group for their needs. Users will see posts, groups, and other users separately (i.e. users can't discover groups and posts at the same time). The Posts, Groups, and Player searches differ by the type of card displayed and the filters available. Clicking on Join will bring the user to the Chat for that group (see Chat page).
 
 # Social Page
 
