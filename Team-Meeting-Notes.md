@@ -268,7 +268,7 @@ Outcomes:
 - Tags can be open ended. #maleGamerGroup. #Dusk2 for CSGO. #Deathmatch for CSGO
 - The player’s tab is going to be basically worthless; you’re going to be looking for players for who you know, and the discovery players will be 
   in the post tab.
-- As an aside. We need to replace CSGO to CS2
+- As an aside, we need to replace CSGO to CS2
 - We’re not going to have supported games anymore. The looking for post title is going to be the name of the game they’re playing. 
 - When you make an LFG post, it’ll be the tag of the games. It’ll start some of the games beforehand. 
 - If someone hasn’t done the game before, they can easily create the game.
@@ -281,7 +281,7 @@ Outcomes:
 - We want it kind of like search games in discovery.
 - Creating games and tags will be simple; one or two textboxes.
 - Input more would be groups and posts.
-- I’ll need to create a looking for posts.
+- Aaron will need to create a looking for posts.
 - Home tab
 - Free SVG images, no attributes, for the three dots in the social page.
 - Create a wiki for our hi-fi pages. Everyone will put their own pages.
