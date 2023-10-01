@@ -34,6 +34,8 @@ Here, users can quickly find other players looking to game, groups, and other us
 
 Here, users can quickly view the posts that they have created, post which they have joined a chat for, groups they are a part of, and chats with individual users. This page can be easily accessed by clicking the 'Social' page in our header. Users will see posts, groups, and other users separately (i.e. users can't see groups and posts at the same time). Clicking on usernames/group names/post titles will bring the user to the respective page. Clicking on the chat button will open the respective chat. Each image above represents a different view after clicking the left selection menu.
 
+# Create Page
+
 # Post Page
 ![Post Not Joined](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/995b72c2-e659-4440-b614-b053e5921378)
 
