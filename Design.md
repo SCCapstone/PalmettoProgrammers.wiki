@@ -42,7 +42,7 @@ Here, users can quickly view the posts that they have created, post which they h
 Here, users can see the full details of a post. This page contains the full information of a post, with the list of players that have joined, the post creator (noted under the header and the user with the gold dot next to them), tags, the description, and more. This page can be accessed from either 'Discover' after searching and clicking on the relevant card, or if the post has already been joined, it can be accessed from the 'Social' page. If users are not part of a post yet, they can join, and they can leave the same way if they are a part of the post. There are two views shown above: one where a user is looking at a post but has yet to join, and the other is after they joined, thus the chat button appears.
 
 # Group Page
-<img width="540" alt="Group page" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/42aa24c8-5d9e-4716-8b17-c455d7beeec0">
+<img width="545" alt="Updated group page" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/1cc25a80-dfea-4ff0-b73b-0236f9bc8fb0">
 
 Here, users can view general information about a group of other users who share common interests. Users are able to review the group, request to join, or view the members that are in the group. Groups can also have specific tags so they are easier to search for (clicking the tag will show you other groups with same tag). 
 
