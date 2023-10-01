@@ -26,10 +26,20 @@ Cards are a unified way of presenting the most important information for a post,
 Here, users can quickly find other players looking to game, groups, and other users that are known to be on the site. This page can be easily accessed by clicking the 'Discovery' tab on our header. Users are able to select filters to find the right user/group for their needs. Users will see posts, groups, and other users separately (i.e. users can't discover groups and posts at the same time). The Posts, Groups, and Player searches differ by the type of card displayed and the filters available. Clicking on Join will bring the user to the Chat for that group (see Chat page).
 
 # Social Page
+![Social-Posts](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/ad1e01d6-9a03-417d-bcaa-5e9e9fcab5f6)
 
-Here, users can quickly view the posts that they have created, post which they have joined a chat for, groups they are a part of, and chats with individual users. This page can be easily accessed by clicking the 'Social' page in our header. Users will see posts, groups, and other users separately (i.e. users can't see groups and posts at the same time). Clicking on usernames/group names/post titles will bring the user to the respective page. 
+![Social-Groups](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/3d39ed04-23ff-42a8-acc4-f7704e063829)
+
+![Social-Friends](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/ea8ff68b-a995-4e76-8045-d69b2696bd47)
+
+Here, users can quickly view the posts that they have created, post which they have joined a chat for, groups they are a part of, and chats with individual users. This page can be easily accessed by clicking the 'Social' page in our header. Users will see posts, groups, and other users separately (i.e. users can't see groups and posts at the same time). Clicking on usernames/group names/post titles will bring the user to the respective page. Clicking on the chat button will open the respective chat. 
 
 # Post Page
+![Post Not Joined](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/995b72c2-e659-4440-b614-b053e5921378)
+
+![Post Joined](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/831fcf8d-66c5-4540-8180-a2b998fc9ee1)
+
+Here, users can see the full details of a post. This page contains the full information of a post, with the list of players that have joined, the post creator (noted under the header and the user with the gold dot next to them), tags, the description, and more. This page can be accessed from either 'Discover' after searching and clicking on the relevant card, or if the post has already been joined, it can be accessed from the 'Social' page. If users are not part of a post yet, they can join, and they can leave the same way if they are a part of the post.
 
 # Group Page
 <img width="540" alt="Group page" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/42aa24c8-5d9e-4716-8b17-c455d7beeec0">
