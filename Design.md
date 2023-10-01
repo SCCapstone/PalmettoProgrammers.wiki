@@ -11,7 +11,7 @@
 Here, users can create an account for Forces Unite. This allows them the ability to create 'looking for' posts, and message other users on the site. If a user is not currently signed in they can easily access this page by clicking 'Sign Up' in our header.
 
 # Sign In Page
-![SignIn](https://github.com/SCCapstone/PalmettoProgrammers/assets/70162138/0144580e-03c9-41f2-a97c-9774aa2c70b4)
+![Hi-fi Design Prototype-3](https://github.com/SCCapstone/PalmettoProgrammers/assets/70162138/bb1e725b-ae37-4578-a945-85ecf820387d)
 
 Here, users can sign in to Forces Unite. This allows them the ability to create 'looking for' posts, and message other users on the site. If a user is not currently signed in they can easily access this page by clicking 'Sign In' in our header.
 
