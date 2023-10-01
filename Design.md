@@ -18,7 +18,7 @@ Here, users can sign in to Forces Unite. This allows them the ability to create 
 # Cards
 <img width="571" alt="Cards" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/50090107/13cf1b7d-f543-4ca1-80be-32330f017b35">
 
-Cards are a unified way of presenting the most important information for a post, event, or player at a glance.
+Cards are a unified way of presenting the most important information for a post, group, or player at a glance.
 
 # Discovery Page
 <img width="800" alt="Discover" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/50090107/78daac0f-5729-4743-b5c5-55caa074fa05">
