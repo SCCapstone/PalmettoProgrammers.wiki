@@ -288,3 +288,17 @@ Outcomes:
 - Drag and drop to the wiki images.
 - https://capstone.cse.sc.edu/milestone/website/#i-built-a-webapp for home. Go to a website and change it to describe what it’s about. Do a few 
   sentences and do lorem ipsum. After a few sentences this is the forces unite game site where gamers find gamers lorem ipsum.
+
+# 10/02/2023
+Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
+
+Agenda:
+- Start discussing requirements
+- Discuss more design
+- Discuss what each person is doing for research
+
