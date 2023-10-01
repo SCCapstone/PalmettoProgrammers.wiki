@@ -6,7 +6,7 @@
 <img width="241" alt="image" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/70162138/9e7c3a03-c4ea-4cfb-a585-3f9c5b579a08">
 
 # Sign Up Page
-![SignUp](https://github.com/SCCapstone/PalmettoProgrammers/assets/70162138/86d42e98-8cf4-4140-bcc4-9a206bc0195c)
+![SignUp](https://github.com/SCCapstone/PalmettoProgrammers/assets/70162138/36adac09-48b6-49a8-95b6-8194653b01f0)
 
 Here, users can create an account for Forces Unite. This allows them the ability to create 'looking for' posts, and message other users on the site. If a user is not currently signed in they can easily access this page by clicking 'Sign Up' in our header.
 
