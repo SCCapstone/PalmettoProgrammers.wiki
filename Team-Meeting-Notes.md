@@ -302,3 +302,18 @@ Agenda:
 - Discuss more design
 - Discuss what each person is doing for research
 
+Outcomes:
+For Requirements:
+- Working on the features on the google spreadsheet found here:
+  https://docs.google.com/spreadsheets/d/14hr0qxg-QrL8ejQyT2BujwWb3aWIbuwfBf6w-od-_Fc/edit?usp=sharing
+- We don’t need an author.
+- Post and group discovery goes under sub sections.
+- Comments on profiles are aspirational. It will be like a review on amazon for a purchase. (Good or bad experience).
+- Do the sub items as individuals and come back later. We’ll focus on the priority of the features later.
+- If we have a reset password feature, we might have to use email/phone number. 
+- Evan did an ai thing for the logo.
+- Work on your research milestone.
+- We want to be able to have the sub features done by this weekend.
+- If we need help with react and connecting it to asp.net contact evan.
+
+
