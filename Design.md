@@ -69,7 +69,7 @@ Here, users can learn about the purpose and functionality of our site. This page
 
 # Create Page
 
-Here, users can create different groups and posts(events), which allow them to customize their experience. Groups allow them to continue talking to the same people, much like a guild/legion and posts is a limited time event, which is used for the purposes of finding people for a match quickly.
+Here, users can create different groups and posts(events), which allow them to customize their experience. Groups allow them to continue talking to the same people, much like a guild/legion and posts is a limited time event, which is used for the purposes of finding people for a match quickly. Note, some parts of the screen will float in place, while the user scrolls down the application.
 
 ![Create Post 1](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/509b4857-819d-4c03-af1f-b2cd642eadf9)
 ![Create Post 2](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/250efbb4-887c-4071-a0e4-d8272b3e1ef6)
