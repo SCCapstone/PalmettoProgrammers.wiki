@@ -73,12 +73,11 @@ When creating the post, if the user doesn't see the game they desire, they can h
 
 ![Create Post 2](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/250efbb4-887c-4071-a0e4-d8272b3e1ef6)
 
-Here, users can create different groups and posts(events), which allow them to customize their experience. Posts are a limited time event, which is used for the purposes of finding people for a match quickly.
-
+Posts are created by users so that other users can find users looking to game.
 
 ![Create Group 1](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/d95ce813-e87b-4c21-8ca4-d55e4a9dad1b)
 
-In the hashtag area, if the user wants to add a new hashtag, they type it in and hit enter. If they don't like the tag they type, they can click on the checkbox and remove the tag.
+Groups are just groups of users. In the hashtag area, if the user wants to add a new hashtag, they type it in and hit enter. If they don't like the tag they type, they can click on the checkbox and remove the tag. 
 
 ![Create Group 2](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/89214ab7-9e53-4c33-bcbd-d8da8f7c9542)
 
