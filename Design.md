@@ -67,9 +67,12 @@ Here, users can learn about the purpose and functionality of our site. This page
 # Create Page
 
 ![Create Post 1](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/509b4857-819d-4c03-af1f-b2cd642eadf9)
+When creating the post, if the user doesn't see the game they desire, they can hit enter and add the game as the game (Post Title). If the user wants to select a different game, they need only type it into the search games box again.
 ![Create Post 2](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/250efbb4-887c-4071-a0e4-d8272b3e1ef6)
 Here, users can create different groups and posts(events), which allow them to customize their experience. Posts are a limited time event, which is used for the purposes of finding people for a match quickly.
 
-![Create Group 1](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/b73e408b-79e9-47bc-b9e9-6b28122d6dfc)
-![Create Group 2](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/ef78f407-e17c-4651-b76a-fd3d099817b1)
-Groups allow them to continue talking to the same people, much like a guild or legion.
+
+![Create Group 1 updated](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/6599d4b1-1266-4489-b058-bfc3613bcb12)
+![Create Group 2](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/89214ab7-9e53-4c33-bcbd-d8da8f7c9542)
+
+Groups allow them to continue talking to the same people, much like a guild or legion. Much like the Posts, the user has customizability. They can add games that their groups want to play. If the game doesn't show. They can add it by hitting enter. The widgets on the left float in place, while the user scrolls down the site.
