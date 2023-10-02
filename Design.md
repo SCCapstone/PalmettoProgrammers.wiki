@@ -63,3 +63,16 @@ Here, users can send messages to users looking to game, their groups, as well as
 # Home Page
 
 Here, users can learn about the purpose and functionality of our site. This page can be easily accessed by clicking the 'Home' tab.
+
+![Home Page 1](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/caddfc9f-a147-41f7-8157-a5c810db9ed0)
+![Home Page 2](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/812f0458-2a91-411b-b63f-851ab692e9ce)
+
+# Create Page
+
+Here, users can create different groups and posts(events), which allow them to customize their experience. Groups allow them to continue talking to the same people, much like a guild/legion and posts is a limited time event, which is used for the purposes of finding people for a match quickly.
+
+![Create Post 1](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/509b4857-819d-4c03-af1f-b2cd642eadf9)
+![Create Post 2](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/250efbb4-887c-4071-a0e4-d8272b3e1ef6)
+
+![Create Group 1](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/b73e408b-79e9-47bc-b9e9-6b28122d6dfc)
+![Create Group 2](https://github.com/SCCapstone/PalmettoProgrammers/assets/106256122/ef78f407-e17c-4651-b76a-fd3d099817b1)
