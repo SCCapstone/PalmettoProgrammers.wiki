@@ -317,7 +317,7 @@ For Requirements:
 - If we need help with react and connecting it to asp.net contact evan.
 
 
-# 10/02/2023
+# 10/09/2023
 Attendees:
 - Aaron
 - Ethan
