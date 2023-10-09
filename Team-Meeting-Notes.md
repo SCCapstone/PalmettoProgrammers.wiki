@@ -329,4 +329,4 @@ Agenda:
 - Discuss Requires and Personal Research Milestone
 
 Outcomes:
-Discussed and edited the requirements page found here: https://docs.google.com/spreadsheets/d/14hr0qxg-QrL8ejQyT2BujwWb3aWIbuwfBf6w-od-_Fc/edit#gid=0. Discussed where group members are in their personal research projects.
+- Discussed and edited the requirements page found here: https://docs.google.com/spreadsheets/d/14hr0qxg-QrL8ejQyT2BujwWb3aWIbuwfBf6w-od-_Fc/edit#gid=0. Discussed where group members are in their personal research projects.
