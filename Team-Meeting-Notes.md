@@ -317,3 +317,16 @@ For Requirements:
 - If we need help with react and connecting it to asp.net contact evan.
 
 
+# 10/02/2023
+Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
+
+Agenda:
+- Discuss Requires and Personal Research Milestone
+
+Outcomes:
+Discussed and edit the requirements page found here: https://docs.google.com/spreadsheets/d/14hr0qxg-QrL8ejQyT2BujwWb3aWIbuwfBf6w-od-_Fc/edit#gid=0. Got an idea of where group members are in their personal research projects.
