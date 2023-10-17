@@ -330,3 +330,33 @@ Agenda:
 
 Outcomes:
 - Discussed and edited the requirements page found here: https://docs.google.com/spreadsheets/d/14hr0qxg-QrL8ejQyT2BujwWb3aWIbuwfBf6w-od-_Fc/edit#gid=0. Discussed where group members are in their personal research projects.
+
+# 10/16/2023
+Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
+
+Agenda:
+- Discuss Outcomes for Personal Research and Future assignments
+
+Outcomes:
+- Discussed Roles for upcoming assignments and possible options for completing the assignments.
+- Two front-end. two backend. 1 person floats between them.
+- Ethan is on backend.
+- James is on backend.
+- Evan floats
+- Aaron backend
+- Jackson on views
+- James, Evan, Aaron Schema & ERD diagrams
+- Ethan and Jackson URL
+- For post service, we’d probably have savePost()
+- Architecture document on a wiki page.
+- Docker? James might make a docker, so we have the same database setup for testing. Have everything running locally, so we have a consistent 
+  environment. The database would be one of the bigger things.
+- Run one command and everything starts up because it runs in its own container environment, and you don’t have to update it. 
+- Azure has a docker. It might be easier to deploy that way.
+- Contact for coding during the break. Preferred nighttime for coding.
+- Evan might design the models and push it to the repo.
