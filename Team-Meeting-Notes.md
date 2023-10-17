@@ -343,6 +343,7 @@ Agenda:
 - Discuss Outcomes for Personal Research and Future assignments
 
 Outcomes:
+- Discussed issues that group members had completing Personal Research and how we can overcome them.
 - Discussed Roles for upcoming assignments and possible options for completing the assignments.
 - Two front-end. two backend. 1 person floats between them.
 - Ethan is on backend.
