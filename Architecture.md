@@ -16,7 +16,7 @@
 
 ## Deployment
 - The frontend and backend will be deployed to an Azure app service. The Azure app service automatically pulls the latest git commit, builds, and starts the .NET project.
-- The database will be deployed to Azure Database for PostgreSQL.
+- Deploying the database will be done by Azure Database for PostgreSQL.
 
 ## Backend API Design
 - TODO API endpoints.
