@@ -86,6 +86,16 @@ TODO
 ## Frontend
 - The website will be a SPA.
 - TODO views, pages, and urls.
-
+- TODO need to create profile settings and acc management design to link to URL.
+#### URLS
+- [https://Forces-Unite.com/create-account](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
+- [https://Forces-Unite.com/sign-in](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-in-page)
+- [https://Forces-Unite.com/home](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#home-page)
+- [https://Forces-unite.com/discovery](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#discovery-page)
+- [https://Forces-Unite.com/social](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#social-page)
+- [https://Forces-Unite.com/post](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#post-page)
+- [https://Forces-Unite.com/group](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#group-page)
+- [https://Forces-Unite.com/user-profile](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-page)
+- [https://Forces-Unite.com/chat](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
 ## Team Member Roles
 TODO
