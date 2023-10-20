@@ -19,6 +19,8 @@
 - Deploying the database will be done by Azure Database for PostgreSQL.
 
 ## Backend API Endpoints
+All are prefixed with /api
+
 ### /posts
 #### POST /posts
 *Create a Post.*
@@ -31,7 +33,7 @@ Request Content:
 - tags: [list of Tag IDs]
 - maxPlayers: Number
 
-#### GET posts/{id}
+#### GET /posts/{id}
 *Get a Post*
 
 Response Body:
@@ -53,7 +55,7 @@ Request Content: TODO discuss pachable features
 *Delete a Post*
 
 ### /tags
-Note: Deleting should probably be done automatically by the server, not the client.
+Note: Deleting be done (automatically) by the server, not the client.
 
 #### POST /tags
 *Create a Tag*
@@ -61,24 +63,123 @@ Note: Deleting should probably be done automatically by the server, not the clie
 Request Content:
 - name: string
 
+Response Content:
+- id: string
+- name: string
+
+#### GET /tags/{id}
+*Get a tag*
+
+Response Content:
+- id: string
+- name: string
+
 #### GET /tags
 *Query for a tag*
+
 Params:
-- query: string (the beggining of a tag, e.g. CS wlll match CS:GO)
+- query: string (the beggining of a tag, e.g. mi will match mic)
 Response Content:
-- tags: [list of tags]
+Response Body:
+- [list of tags]
 
-## /games
-TODO
+### /games
+#### POST /games
+*Create a game*
 
-## /user
-TODO
+Request Content:
+- name: string
 
-## Chat
-TODO
+Response Content:
+- id: string
+- name: string
+
+#### GET /games/{id}
+*Get a game*
+
+Response Content:
+- id: string
+- name: string
+
+#### GET /games
+*Query for a game*
+
+Params:
+- query: string (the beggining of a games, e.g. CS will match CS:GO)
+Response Body:
+- [list of games]
+
+### /user
+#### GET /user/{id}
+*Get user info*
+
+Response Content:
+- username: string
+- age: number
+- bio: string
+- tags: [tags]
+- games: [games]
+- friends: [users]
+- posts: [posts]
+- groups: [groups]
+
+#### PATCH /user/{id}
+*Set user info*
+
+Requries authentication.
+
+Possible Request Content:
+- age: number
+- bio: string
+- tags: [tags]
+- games: [games]
+
+#### /accounts
+*See and change account settings*
+
+#### GET /accounts/auth
+*Authenticate*
+
+Request:
+- username: string
+- password: string
+
+Response:
+- token: string
+
+#### POST /accounts
+*Create an account*
+
+Request:
+- username: string
+- password: string
+
+Response:
+- id: string
+- username: string
+
+#### GET /accounts/{id}
+*Get user account info*
+
+Response:
+- id: string
+- username: string
+
+#### POST /accounts/{id}
+*Update user account info*
+
+Request:
+- password: string
+
+### Chat
+TODO evan
+TODO add to /posts
+
+### Groups
+TODO After POC
 
 ## Backend Classes
-- TODO UML
+TODO UML
 
 ## Database
 TODO
