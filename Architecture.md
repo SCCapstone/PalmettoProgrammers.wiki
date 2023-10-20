@@ -87,7 +87,8 @@ TODO
 - The website will be a SPA.
 - TODO views, pages, and urls.
 - TODO need to create profile settings and acc management design to link to URL.
-#### URLS
+
+### URLS
 - [https://forces-unite.com/register](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
 - [https://forces-unite.com/login](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-in-page)
 - [https://forces-unite.com/home](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#home-page)
@@ -99,5 +100,9 @@ TODO
 - [https://forces-unite.com/create](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
 - [https://forces-unite.com/chat](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
 - TODO add parameters
+
+### Views
+TODO
+
 ## Team Member Roles
 TODO
