@@ -134,8 +134,8 @@ Possible Request Content:
 - tags: [tags]
 - games: [games]
 
-#### /accounts
-*See and change account settings*
+### /accounts
+*Manage accounts*
 
 #### GET /accounts/auth
 *Authenticate*
