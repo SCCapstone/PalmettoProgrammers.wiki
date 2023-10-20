@@ -88,15 +88,15 @@ TODO
 - TODO views, pages, and urls.
 - TODO need to create profile settings and acc management design to link to URL.
 #### URLS
-- [https://Forces-Unite.com/create-account](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
-- [https://Forces-Unite.com/sign-in](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-in-page)
-- [https://Forces-Unite.com/home](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#home-page)
-- [https://Forces-unite.com/discovery](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#discovery-page)
-- [https://Forces-Unite.com/social](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#social-page)
-- [https://Forces-Unite.com/post](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#post-page)
-- [https://Forces-Unite.com/group](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#group-page)
-- [https://Forces-Unite.com/user-profile](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-page)
-- [https://Forces-Unite.com/create](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
-- [https://Forces-Unite.com/chat](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
+- [https://forces-unite.com/register](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
+- [https://forces-unite.com/login](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-in-page)
+- [https://forces-unite.com/home](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#home-page)
+- [https://forces-unite.com/discovery](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#discovery-page)
+- [https://forces-unite.com/social](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#social-page)
+- [https://forces-unite.com/post](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#post-page)
+- [https://forces-unite.com/group](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#group-page)
+- [https://forces-unite.com/profile](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-page)
+- [https://forces-unite.com/create](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
+- [https://forces-unite.com/chat](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
 ## Team Member Roles
 TODO
