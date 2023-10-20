@@ -222,16 +222,16 @@ TODO
 - TODO need to create profile settings and acc management design to link to URL.
 
 ### URLS
-- [https://forces-unite.com/register](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
-- [https://forces-unite.com/login](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-in-page)
-- [https://forces-unite.com/home](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#home-page)
-- [https://forces-unite.com/discovery](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#discovery-page)
-- [https://forces-unite.com/social](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#social-page)
-- [https://forces-unite.com/post](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#post-page)
-- [https://forces-unite.com/group](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#group-page)
-- [https://forces-unite.com/profile](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-page)
-- [https://forces-unite.com/create](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
-- [https://forces-unite.com/chat](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
+- [https://forcesunite.com/register](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
+- [https://forcesunite.com/login](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-in-page)
+- [https://forcesunite.com/home](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#home-page)
+- [https://forcesunite.com/discovery](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#discovery-page)
+- [https://forcesunite.com/social](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#social-page)
+- [https://forcesunite.com/post](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#post-page)
+- [https://forcesunite.com/group](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#group-page)
+- [https://forcesunite.com/profile](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-page)
+- [https://forcesunite.com/create](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
+- [https://forcesunite.com/chat](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
 - TODO add parameters
 
 ### Views
