@@ -98,5 +98,6 @@ TODO
 - [https://forces-unite.com/profile](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-page)
 - [https://forces-unite.com/create](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
 - [https://forces-unite.com/chat](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
+- TODO add parameters
 ## Team Member Roles
 TODO
