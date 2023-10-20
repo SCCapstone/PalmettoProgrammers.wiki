@@ -49,6 +49,15 @@ Response Body:
 #### DELETE /posts/{id}
 *Delete a Post*
 
+#### POST /posts/users/
+*Add a user to a post*
+
+Request:
+- User: id
+
+#### DELETE /posts/users/{id}
+*Remove a user from a post*
+
 ### /tags
 Note: Deleting be done (automatically) by the server, not the client.
 
@@ -166,12 +175,40 @@ Response:
 Request:
 - password: string
 
+### /groups
+#### POST /groups
+*Create a Group.*
+
+Request Content:
+- creator: UserID
+- description: String
+- tags: [list of Tag IDs]
+
+#### GET /groups/{id}
+*Get a Group*
+
+Response Body:
+- group: ID
+- creator: UserID
+- description: String
+- tags: [list of Tag IDs]
+- users: [list of UserID]
+
+#### DELETE /groups/{id}
+*Delete a Group*
+
+#### POST /groups/users/
+*Add a user to a group*
+
+Request:
+- user: id
+
+#### DELETE /groups/users/{id}
+*Remove a user from a group*
+
 ### Chat
 TODO evan
 TODO add to /posts
-
-### Groups
-TODO After POC
 
 ## Backend Classes
 TODO UML
