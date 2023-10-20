@@ -46,11 +46,6 @@ Response Body:
 - users: [list of UserID]
 - maxPlayers: Number
 
-#### PATCH /posts
-*Update a Post*
-
-Request Content: TODO discuss pachable features
-
 #### DELETE /posts/{id}
 *Delete a Post*
 
