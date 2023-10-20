@@ -26,7 +26,6 @@ All are prefixed with /api
 *Create a Post.*
 
 Request Content:
-- creator: UserID
 - game: GameID
 - dateAndTime TODO flesh out
 - description: String
