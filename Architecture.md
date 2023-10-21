@@ -19,8 +19,6 @@
         - Microsoft.AspNetCore.SignalR for chatting with websockets.
     - PostgreSQL for the database.
     - xUnit test for backend unit and end to end testing (after POC).
-    - [ ] TODO library needed for authentication?
-    - [ ] TODO chat libraries?
 
 ## Deployment
 - The frontend and backend will be deployed to an Azure app service. The Azure app service automatically pulls the latest git commit, builds, and starts the .NET project.
