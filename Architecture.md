@@ -293,7 +293,7 @@ TODO
 - [https://forcesunite.com/register](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
 - [https://forcesunite.com/login](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-in-page)
 - [https://forcesunite.com/home](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#home-page)
-- [https://forcesunite.com/discovery?q=non-toxic&filter=counter-strike-global-offence&tag=profressional&tag2=dust-ll](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#discovery-page)
+- [https://forcesunite.com/discovery?q=non-toxic&filter=counter-strike-global-offence&tag=profressional&tag2=dust-ll&start_date=9-23-23&end_date=9-25-23](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#discovery-page)
 - [https://forcesunite.com/social](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#social-page)
 - [https://forcesunite.com/post](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#post-page)
 - [https://forcesunite.com/group](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#group-page)
