@@ -33,7 +33,7 @@ All are prefixed with /api
 
 Request Content:
 - game: GameID
-- dateAndTime TODO flesh out
+- scheduledFor: string (dateandtime ISO 8601)
 - description: String
 - tags: [list of Tag IDs]
 - maxPlayers: Number
@@ -45,11 +45,12 @@ Response Body:
 - post: ID
 - creator: UserID
 - game: GameID
-- dateAndTime TODO flesh out
+- scheduledFor: string (dateandtime ISO 8601)
 - description: String
 - tags: [list of Tag IDs]
 - users: [list of UserID]
 - maxPlayers: Number
+- chat: ID
 
 #### DELETE /posts/{id}
 *Delete a Post*
@@ -198,6 +199,7 @@ Response Body:
 - description: String
 - tags: [list of Tag IDs]
 - users: [list of UserID]
+- chat: ID
 
 #### DELETE /groups/{id}
 *Delete a Group*
@@ -211,9 +213,28 @@ Request:
 #### DELETE /groups/users/{id}
 *Remove a user from a group*
 
-### Chat
-TODO evan
-TODO add to /posts
+### /chats
+Note: Chat creation done when posts, groups, and players are connected, the client shouldn't be the creator.
+
+#### POST /chats/{id}/messages
+*Post a chat message*
+
+Request:
+- message: string
+
+#### GET /chats/{id}/messages
+*Get a chat messages*
+
+Response:
+- list of messages with:
+    - createdAt: string (dateAndTime)
+    - user: ID
+    - content: string
+
+### /search
+*For searching posts, users, and groups*
+
+TODO
 
 ## Database
 TODO
