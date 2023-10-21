@@ -3,12 +3,20 @@
     - React for the frontend framework.
     - Vite for building.
     - npm for package management package management.
-    - [ ] TODO use bootstrap?
-    - [ ] TODO ui framework?
+    - [ ] TODO ui framework? bootstrap or another?
 - Backend
     - ASP.NET as the backend framework.
-        - Microsoft.EntityFrameworkCore.Design and Npgsql.EntityFrameworkCore.PostgreSQL for .NET database access.
         - NuGet for package management.
+        - Database libraries:
+            - Microsoft.EntityFrameworkCore.Design
+            - Npgsql.EntityFrameworkCore.PostgreSQL
+            - Microsoft.EntityFrameworkCore
+            - Microsoft.EntityFrameworkCore.Tools
+        - Authentication libraries:
+            - Microsoft.AspNetCore.Authentication.JwtBearer
+            - Microsoft.AspNetCore.Identity.EntityFrameworkCore
+            - Microsoft.AspNetCore.Identity
+        - Microsoft.AspNetCore.SignalR for chatting with websockets.
     - PostgreSQL for the database.
     - xUnit test for backend unit and end to end testing (after POC).
     - [ ] TODO library needed for authentication?
@@ -208,9 +216,6 @@ Request:
 ### Chat
 TODO evan
 TODO add to /posts
-
-## Backend Classes
-TODO UML
 
 ## Database
 TODO
