@@ -3,7 +3,8 @@
     - React for the frontend framework.
     - Vite for building.
     - npm for package management package management.
-    - [ ] TODO ui framework? bootstrap or another?
+    - [ ] TODO ui framework? bootstrap or another? tailwhind for css?
+        - see https://themesberg.com/blog/design/tailwind-css-vs-bootstrap
 - Backend
     - ASP.NET as the backend framework.
         - NuGet for package management.
@@ -214,7 +215,7 @@ Request:
 *Remove a user from a group*
 
 ### /chats
-Note: Chat creation done when posts, groups, and players are connected, the client shouldn't be the creator.
+Note: Chat creation done when posts, groups, and players are connected, the client shouldn't be the creator. Similarly, Chat deletion is handled by the server.
 
 #### POST /chats/{id}/messages
 *Post a chat message*
@@ -225,6 +226,10 @@ Request:
 #### GET /chats/{id}/messages
 *Get a chat messages*
 
+Params:
+- limit: int *The maximum number of results to return (for pagination)*
+- offset: int *The index of the first returned result (for pagination)*
+
 Response:
 - list of messages with:
     - createdAt: string (dateAndTime)
@@ -234,7 +239,47 @@ Response:
 ### /search
 *For searching posts, users, and groups*
 
-TODO
+### /search/posts
+Params:
+- (optional) games: comma seperated string *E.g. CS:GO,Dota 2*
+- (optional) after: string with ISO time
+- (optional) requiredPlayers: num
+- (optional) tags: comma seperated string
+- (optional) text: string
+- sort: comma deliniated string with asc/desc *E.g. "time:asc,players:desc"*
+- limit: int *The maximum number of results to return (for pagination)*
+- offset: int *The index of the first returned result (for pagination)*
+
+Response:
+- array of [posts](#get-postsid)
+
+### /search/users
+Params:
+- (optional) username: string
+- (optional) olderThan: num *age*
+- (optional) games: comma seperated string *E.g. CS:GO,Dota 2*
+- (optional) tags: comma seperated string
+- (optional) text: string *text in bio*
+- sort: comma deliniated string with asc/desc *E.g. "time:asc,players:desc"*
+- limit: int *The maximum number of results to return (for pagination)*
+- offset: int *The index of the first returned result (for pagination)*
+
+Response:
+- array of [users](#get-userid)
+
+### /search/groups
+Params:
+- (optional) name: string
+- (optional) games: comma seperated string *E.g. CS:GO,Dota 2*
+- (optional) minPlayers: num *the minimum amount of players in the group*
+- (optional) tags: comma seperated string
+- (optional) text: string *text in bio*
+- sort: comma deliniated string with asc/desc *E.g. "time:asc,players:desc"*
+- limit: int *The maximum number of results to return (for pagination)*
+- offset: int *The index of the first returned result (for pagination)*
+
+Response:
+- array of [groups](#get-groupsid)
 
 ## Database
 TODO
