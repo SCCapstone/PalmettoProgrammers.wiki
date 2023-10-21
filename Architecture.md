@@ -303,7 +303,52 @@ TODO
 - TODO add parameters
 
 ### Views
-TODO
+[Design#Create-Page](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
+
+- Navigation-bar: Allows user to navigate sections of the website through the clicking of links.
+- Home button: Allows the user to travel to the home page of the website.
+- Discover button: Allows the user to travel to the discover page of the website.
+- Social button: Allows the user to travel to the discover page of the website.
+- Create button: Allows the user to travel to the create page of the website.
+- Create Post button: Allows the user to navigate to the create post section of the create page to create a post.
+- Create Post button label: Informs the user of the purpose of the button.
+- Game (Post Title) Down-Arrow: Allows the user to hide and unhide the Game (Post Title) section.
+- Game (Post Title) label: Used to inform the user of the purpose of the Game (Post Title) textbox.
+- Game (Post Title) textbox: Used to set the title of the post, which is also the game the user wishes to gather people to play. It can also be used to 
+  search pre-existing games.
+- Game (Post Title) checkbox: Used to display the selected game to the user, so they can change the chosen game, if necessary.
+- Time Down-Arrow: Allows the user to hide and unhide the Time section.
+- Time label: Used to inform the user of the purpose of the Time radius buttons and Time entry textboxes.
+- Time radius button (Any): Used to display to the user that they wish to play at any unspecified time.
+- Time radius button (Between): Allows the user to select options between two specified times that they desire to play a game.
+- Time checkbox 1: Used to select the start time that the user wishes to begin playing the game.
+- Time 'And' label: Used to assist the user in understanding the start and end times.
+- Time checkbox 2: Used to select the end time that the user wishes to finish playing the game.
+- Communication Down-Arrow: Allows the user to hide and unhide the Communication section.
+- Communication label: Used to inform the user of the purpose of the Communication radius buttons.
+- Communication radius button (Any): Allows the user to select the communication type (Any) required to join the user's Post.
+- Communication radius button (Mic): Allows the user to select the communication type (Mic) required to join the user's Post.
+- Communication radius button (No Mic): Allows the user to select the communication type (No Mic) required to join the user's Post.
+- Hashtags Down-Arrow: Allows the user to hide and unhide the Hashtag section.
+- Hashtags label: Used to inform the user of the purpose of the hashtag section.
+- Hashtags textbox: Allows the user to type in the desired hashtags for their post.
+- Hashtags checkboxes: Allows the user to see the previously selected hashtags for their post.
+- Hashtags Down-Arrow: Allows the user to hide and unhide the Hashtag section.
+- Number of Players Needed Down-Arrow: Allows the user to hide and unhide the Number of Players Needed section.
+- Number of Players Needed label: Used to inform the user of the purpose of the Number of Players Needed section.
+- Number of Players Needed Radius button (Any): Used to display to the user they wish to play with (Any) number of players.
+- Number of Players Needed Radius button (Between): Used to display to the user they wish to play with a number of players (Between) a lowest and highest 
+  number of players allowed.
+- Number of Players Needed Textbox 1: Used to select the Lowest number of players that the user wishes to begin playing the game.
+- Number of Players Needed 'And' label: Used to assist the user in understanding the lowest and highest number of players textboxes.
+- Number of Players Needed Textbox 2: Used to select the Highest number of players that the user wishes to begin playing the game.
+- Description Down-Arrow: Allows the user to hide and unhide the Description section.
+- Description label: Used to inform the user of the purpose of the Description section.
+- Description textbox: Allows the user to describe the purpose of the post to other players.
+- Create Button label: Informs the user of the purpose of the button.
+- Create Button: With the specified choices, allows the user to create a post.
+- Clear Button label: Informs the user of the purpose of the button.
+- Clear Button: Sets the choices of the create post section back to default values.
 
 ## Team Member Roles
 TODO
