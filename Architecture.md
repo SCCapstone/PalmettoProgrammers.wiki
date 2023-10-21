@@ -293,13 +293,13 @@ TODO
 - [https://forcesunite.com/register](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
 - [https://forcesunite.com/login](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-in-page)
 - [https://forcesunite.com/home](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#home-page)
-- [https://forcesunite.com/discovery](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#discovery-page)
+- [https://forcesunite.com/discovery?q=non-toxic&filter=counter-strike-global-offence&tag=profressional&tag2=dust-ll](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#discovery-page)
 - [https://forcesunite.com/social](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#social-page)
 - [https://forcesunite.com/post](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#post-page)
 - [https://forcesunite.com/group](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#group-page)
-- [https://forcesunite.com/profile](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-page)
+- [https://forcesunite.com/profile/sam](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-page)
 - [https://forcesunite.com/create](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
-- [https://forcesunite.com/chat](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
+- [https://forcesunite.com/chat/6](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
 - TODO add parameters
 
 ### Views
