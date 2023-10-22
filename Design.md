@@ -53,9 +53,9 @@ Here, users can view general information about a group of other users who share 
 Here, users can view information about other users and themselves. Users can get to their own profile by clicking their avatar on our header and then clicking "my profile" on the drop down menu. Users can view other user pages by clicking on usernames on tiles in our Discovery/Social pages. When viewing another profile, users will be given the options to send a message or a friend request. 
 
 # User Profile Settings
-<img width="514" alt="Profile Settings" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/c855ec9e-ce20-4550-ae30-e121765c2d55">
+<img width="514" alt="Profile settings updated" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/0c3ad563-996b-4c3f-99cf-f57156a8a465">
 
-Here, users can edit their profiles to display the information they want. To get to the profile settings, users click their avatar on our header and then click "edit profile" on the drop down menu. The user will be able to edit the following: profile picture, profile banner, age display, online status display, favorite games, and their "about me" section. To change their username or "about me" section, the user can click on the text boxes. The profile picture and banner image can be edited by clicking the images themselves. The display age, display online status, and favorite games can be edited by clicking the check boxes that reflect the user's preferences. 
+Here, users can edit their profiles to display the information they want. To get to the profile settings, users click their avatar on our header and then click "edit profile" on the drop down menu. The user will be able to edit the following: profile picture, profile banner, age display, online status display, favorite games, and their "about me" section. To change their username or "about me" section, the user can click on the text boxes. The profile picture and banner image can be edited by clicking the images themselves. The display age, display online status, and favorite games can be edited by clicking the check boxes that reflect the user's preferences. Users can save their profile settings by clicking the save button. 
 
 # Chat Page
 <img width="800" alt="Chat" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/50090107/f3e3333f-fac1-4e02-be7d-49c33a05a895">
