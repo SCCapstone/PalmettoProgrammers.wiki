@@ -311,24 +311,27 @@ Our database models, outlined bellow, will be implemented using Entity Framework
 - [https://forcesunite.com/profile/profile-settings](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-settings)
 
 ### Views
+
+
+### Components
 [Design#Create-Page](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
 
-- Navigation View
-- - Nav-Bar: Allows user to navigate sections of the website through the clicking of links.
-- Home button: Allows the user to travel to the home page of the website.
-- Discover button: Allows the user to travel to the discover page of the website.
-- Social button: Allows the user to travel to the discover page of the website.
-- Create View
+- Navigation
+- - Navigation Bar: Allows user to navigate sections of the website through the clicking of links.
+- - Home button: Allows the user to travel to the home page of the website.
+- - Discover button: Allows the user to travel to the discover page of the website.
+- - Social button: Allows the user to travel to the discover page of the website.
+- Create
 - - Create button: Allows the user to travel to the create page of the website.
 - - Create Post button: Allows the user to navigate to the create post section of the create page to create a post.
 - - Create Post button label: Informs the user of the purpose of the button.
-- Game View
+- Game
 - - Game (Post Title) Down-Arrow: Allows the user to hide and unhide the Game (Post Title) section.
 - - Game (Post Title) label: Used to inform the user of the purpose of the Game (Post Title) textbox.
 - - Game (Post Title) textbox: Used to set the title of the post, which is also the game the user wishes to gather people to play. It can also be used to 
   search preexisting games.
 - - Game (Post Title) checkbox: Used to display the selected game to the user, so they can change the chosen game, if necessary.
-- Time View
+- Time
 - - Time Down-Arrow: Allows the user to hide and unhide the Time section.
 - - Time label: Used to inform the user of the purpose of the Time radius buttons and Time entry textboxes.
 - - Time radius button (Any): Used to display to the user that they wish to play at any unspecified time.
@@ -336,7 +339,7 @@ Our database models, outlined bellow, will be implemented using Entity Framework
 - - Time checkbox 1: Used to select the start time that the user wishes to begin playing the game.
 - - Time 'And' label: Used to assist the user in understanding the start and end times.
 - - Time checkbox 2: Used to select the end time that the user wishes to finish playing the game.
-- Communication View
+- Communication
 - - Communication Down-Arrow: Allows the user to hide and unhide the Communication section.
 - - Communication label: Used to inform the user of the purpose of the Communication radius buttons.
 - - Communication radius button (Any): Allows the user to select the communication type (Any) required to join the user's Post.
