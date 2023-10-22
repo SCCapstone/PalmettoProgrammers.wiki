@@ -57,6 +57,12 @@ Here, users can view information about other users and themselves. Users can get
 
 Here, users can edit their profiles to display the information they want. To get to the profile settings, users click their avatar on our header and then click "edit profile" on the drop down menu. The user will be able to edit the following: profile picture, profile banner, age display, online status display, favorite games, and their "about me" section. To change their username or "about me" section, the user can click on the text boxes. The profile picture and banner image can be edited by clicking the images themselves. The display age, display online status, and favorite games can be edited by clicking the check boxes that reflect the user's preferences. Users can save their profile settings by clicking the save button. 
 
+# Account Management
+<img width="398" alt="Account Management Page" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/f14fece4-e5e9-427c-905c-5fcc2345f77a">
+<img width="460" alt="Blocked Accounts" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/3771f485-5999-4403-a897-94626ad36e70">
+
+Here, users can edit their account settings. To get to the account management page, users click their avatar on our header and then click "account management" on the drop down menu. The user will be able to edit their password, email, message preferences, and name. To change the password, the user must type their current password first then type their new password twice to confirm it. The user's name and email can be edited by clicking the text box. Message preferences are changed by clicking the checkboxes that reflect the user's preferences (The user can not have "everyone" and "friends only" checked at the same time.) When clicked, the "blocked users" button will display all other accounts that have been blocked by the user. It will also offer the option to unblock any of the blocked accounts. If the user wants to delete their account, they can click the "delete account" button. The user will be asked to confirm if they would like to delete their account. To save any edits made, the user can click the "save all changes" button. 
+
 # Chat Page
 <img width="800" alt="Chat" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/50090107/f3e3333f-fac1-4e02-be7d-49c33a05a895">
 
