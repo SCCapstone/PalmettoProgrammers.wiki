@@ -359,6 +359,7 @@ General Components:
 - Down-Arrow: Allows the user to hide and display the section.
 - Radius Buttons: Allows the user to see previously selected options.
 - Check-boxes: Allows the user to see previously selected options.
+- Images: Depending on the functionality, the image is displayed by site admins or allows the user to select an image for the appropriate site section.
 
 Example of Components: [Create Page](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
 
@@ -367,7 +368,7 @@ Example of Components: [Create Page](https://github.com/SCCapstone/PalmettoProgr
 - - Home button: Allows the user to travel to the home page of the website.
 - - Discover button: Allows the user to travel to the discover page of the website.
 - - Social button: Allows the user to travel to the discover page of the website.
-- Create
+- Create (Post or Group)
 - - Create button: Allows the user to travel to the create page of the website.
 - - Create Post button: Allows the user to navigate to the create post section of the create page to create a post.
 - - Create Post button label: Informs the user of the purpose of the button.
@@ -414,6 +415,9 @@ Example of Components: [Create Page](https://github.com/SCCapstone/PalmettoProgr
 - Create Button: With the specified choices, allows the user to create a post.
 - Clear Button label: Informs the user of the purpose of the button.
 - Clear Button: Sets the choices of the create post section back to default values.
+- Upload Image Label: Informs the user of the purpose of the button.
+- Upload Image Button: Allows the user to select an image to display in the provided area.
+- Group Image: Displays a selected image to users.
 
 ## Team Member Roles
 - James: Backend
