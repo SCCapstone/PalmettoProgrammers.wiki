@@ -409,4 +409,4 @@ This will include the details for a post, group, or user that you are chatting w
 - jbytes1027: Backend
 - Evan: Chat/Backend
 - Ethan: Flex
-- TODO
+- Jackson: Frontend
