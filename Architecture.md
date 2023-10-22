@@ -368,7 +368,7 @@ Example of Components: [Create Page](https://github.com/SCCapstone/PalmettoProgr
 - - Home button: Allows the user to travel to the home page of the website.
 - - Discover button: Allows the user to travel to the discover page of the website.
 - - Social button: Allows the user to travel to the discover page of the website.
-- Create (Post or Group)
+- Create (Group components mirror Post)
 - - Create button: Allows the user to travel to the create page of the website.
 - - Create Post button: Allows the user to navigate to the create post section of the create page to create a post.
 - - Create Post button label: Informs the user of the purpose of the button.
