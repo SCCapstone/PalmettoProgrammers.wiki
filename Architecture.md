@@ -350,7 +350,17 @@ This will include multiple filters to refine search results.
 This will include the details for a post, group, or user that you are chatting with, as well as the current number of people you are chatting with if it is a post or group.
 
 ### Components
-[Design#Create-Page](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
+[Design Components](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design)
+
+General Components:
+- Textboxes: Makes options, inform other users of desired traits to have, search for material, etc. 
+- Labels: Informs the user of the purpose of the associated button, radius, textbox, etc.
+- Buttons: Performs the function, which is described in the label.
+- Down-Arrow: Allows the user to hide and display the section.
+- Radius Buttons: Allows the user to see previously selected options.
+- Check-boxes: Allows the user to see previously selected options.
+
+Example of Components: [Create Page](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
 
 - Navigation
 - - Navigation Bar: Allows user to navigate sections of the website through the clicking of links.
@@ -362,13 +372,13 @@ This will include the details for a post, group, or user that you are chatting w
 - - Create Post button: Allows the user to navigate to the create post section of the create page to create a post.
 - - Create Post button label: Informs the user of the purpose of the button.
 - Game
-- - Game (Post Title) Down-Arrow: Allows the user to hide and unhide the Game (Post Title) section.
+- - Game (Post Title) Down-Arrow: Allows the user to hide and display the Game (Post Title) section.
 - - Game (Post Title) label: Used to inform the user of the purpose of the Game (Post Title) textbox.
 - - Game (Post Title) textbox: Used to set the title of the post, which is also the game the user wishes to gather people to play. It can also be used to 
   search preexisting games.
 - - Game (Post Title) checkbox: Used to display the selected game to the user, so they can change the chosen game, if necessary.
 - Time
-- - Time Down-Arrow: Allows the user to hide and unhide the Time section.
+- - Time Down-Arrow: Allows the user to hide and display the Time section.
 - - Time label: Used to inform the user of the purpose of the Time radius buttons and Time entry textboxes.
 - - Time radius button (Any): Used to display to the user that they wish to play at any unspecified time.
 - - Time radius button (Between): Allows the user to select options between two specified times that they desire to play a game.
@@ -376,19 +386,19 @@ This will include the details for a post, group, or user that you are chatting w
 - - Time 'And' label: Used to assist the user in understanding the start and end times.
 - - Time checkbox 2: Used to select the end time that the user wishes to finish playing the game.
 - Communication
-- - Communication Down-Arrow: Allows the user to hide and unhide the Communication section.
+- - Communication Down-Arrow: Allows the user to hide and display the Communication section.
 - - Communication label: Used to inform the user of the purpose of the Communication radius buttons.
 - - Communication radius button (Any): Allows the user to select the communication type (Any) required to join the user's Post.
 - - Communication radius button (Mic): Allows the user to select the communication type (Mic) required to join the user's Post.
 - - Communication radius button (No Mic): Allows the user to select the communication type (No Mic) required to join the user's Post.
 - Hashtags
-- - Hashtags Down-Arrow: Allows the user to hide and unhide the Hashtag section.
+- - Hashtags Down-Arrow: Allows the user to hide and display the Hashtag section.
 - - Hashtags label: Used to inform the user of the purpose of the hashtag section.
 - - Hashtags textbox: Allows the user to type in the desired hashtags for their post.
-- - Hashtags checkboxes: Allows the user to see the previously selected hashtags for their post.
-- - Hashtags Down-Arrow: Allows the user to hide and unhide the Hashtag section.
+- - Hashtags check-boxes: Allows the user to see the previously selected hashtags for their post.
+- - Hashtags Down-Arrow: Allows the user to hide and display the Hashtag section.
 - Number of Players
-- - Number of Players Needed Down-Arrow: Allows the user to hide and unhide the Number of Players Needed section.
+- - Number of Players Needed Down-Arrow: Allows the user to hide and display the Number of Players Needed section.
 - - Number of Players Needed label: Used to inform the user of the purpose of the Number of Players Needed section.
 - - Number of Players Needed Radius button (Any): Used to display to the user they wish to play with (Any) number of players.
 - - Number of Players Needed Radius button (Between): Used to display to the user they wish to play with a number of players (Between) a lowest and highest 
@@ -397,7 +407,7 @@ This will include the details for a post, group, or user that you are chatting w
 - - Number of Players Needed 'And' label: Used to assist the user in understanding the lowest and highest number of players textboxes.
 - - Number of Players Needed Textbox 2: Used to select the Highest number of players that the user wishes to begin playing the game.
 - Description
-- - Down-Arrow: Allows the user to hide and unhide the Description section.
+- - Down-Arrow: Allows the user to hide and display the Description section.
 - - Description label: Used to inform the user of the purpose of the Description section.
 - - Description textbox: Allows the user to describe the purpose of the post to other players.
 - Create Button label: Informs the user of the purpose of the button.
@@ -406,7 +416,7 @@ This will include the details for a post, group, or user that you are chatting w
 - Clear Button: Sets the choices of the create post section back to default values.
 
 ## Team Member Roles
-- jbytes1027: Backend
+- James: Backend
 - Evan: Chat/Backend
 - Ethan: Flex
 - Jackson: Frontend
