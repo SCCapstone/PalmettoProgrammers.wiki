@@ -32,10 +32,11 @@ All are prefixed with /api
 
 Request Content:
 - game: GameID
-- scheduledFor: string (dateandtime ISO 8601)
-- description: String
-- tags: [list of Tag IDs]
-- maxPlayers: Number
+- title: String
+- (optional) scheduledFor: string (dateandtime ISO 8601)
+- (optional) description: String
+- (optional) tags: [list of Tag IDs]
+- (optional) maxPlayers: Number
 
 #### GET /posts/{id}
 *Get a Post*
