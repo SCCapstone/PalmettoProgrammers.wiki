@@ -311,7 +311,43 @@ Our database models, outlined bellow, will be implemented using Entity Framework
 - [https://forcesunite.com/profile/profile-settings](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-settings)
 
 ### Views
+#### Header/Navigation Bar
+![Header Bar](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/892f0271-a714-4903-a08f-b6f0410eb09c)  
+View that displays all accessible areas of the website, such as Discover, Social, and Create. This will be displayed on any page that is not sign in/sign up.
 
+#### Content
+Main content of the webpage. This will change depending on which page a user is on.
+
+##### Sign Up/Sign In Forms
+![SignUp](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/77a4b76b-bfe8-4eae-bb74-756491065046)  
+Forms that include details for users to either sign in or sign up.
+
+##### Content Cards
+![Post Card](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/e4e77710-9713-4ed2-a87a-f1442e2011df)
+![Group Card](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/0a4051fe-814f-497a-9e87-c5e0643fc1a0)
+![Player Card](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/9bf2e8fd-4c19-4cad-9df2-b882a94bdbf2)  
+Content cards will display a overview of many of the high level details for players, posts, and groups.
+
+##### Chat
+![Chat](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/93686345-3696-478d-9e98-02cc28e4fbf9)  
+Chat that is displayed when going to the associated chat page of a post, group, or user.
+
+##### Post/Group Descriptions
+![PostContent](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/46d65552-bd7a-4478-a5b0-a2c63505d4a9)
+![GroupContent](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/8cf1bb15-92e8-40b1-a7a7-a90b04b93482)  
+
+This is the main content when clicking on a post or group page. It displays the group or post description, current number of players/members, and more.
+
+#### Sidebars
+Sidebars can also change depending on the page a user is on.
+
+##### Discover Sidebar
+![DSidebar](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/cf148b65-9ddd-4144-9ba6-149b6cd49e73)  
+This will include multiple filters to refine search results.
+
+##### Chat Sidebar
+![CSidebar](https://github.com/SCCapstone/PalmettoProgrammers/assets/69971131/6871fd4d-a0b8-47ad-8e55-34f6871a29b8)  
+This will include the details for a post, group, or user that you are chatting with, as well as the current number of people you are chatting with if it is a post or group.
 
 ### Components
 [Design#Create-Page](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
