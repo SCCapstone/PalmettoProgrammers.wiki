@@ -30,7 +30,7 @@ All are prefixed with /api
 #### POST /posts
 *Create a Post.*
 
-Request Content:
+Request:
 - game: GameID
 - title: string
 - (optional) scheduledFor: string (dateandtime ISO 8601)
@@ -41,7 +41,7 @@ Request Content:
 #### GET /posts/{id}
 *Get a Post*
 
-Response Body:
+Response:
 - post: ID
 - title: string
 - creator: UserID
@@ -74,44 +74,44 @@ Note: Deleting be done (automatically) by the server, not the client.
 #### POST /tags
 *Create a Tag*
 
-Request Content:
+Request:
 - name: string
 
-Response Content:
+Response:
 - id: string
 - name: string
 
 #### GET /tags/{id}
 *Get a tag*
 
-Response Content:
+Response:
 - id: string
 - name: string
 
 #### GET /tags
 *Query for a tag*
 
-Params:
-- query: string (the beggining of a tag, e.g. mi will match mic)
-Response Content:
-Response Body:
+Request:
+- query: string (the beginning of a tag, e.g. mi will match mic)
+
+Response:
 - [list of tags]
 
 ### /games
 #### POST /games
 *Create a game*
 
-Request Content:
+Request:
 - name: string
 
-Response Content:
+Response:
 - id: string
 - name: string
 
 #### GET /games/{id}
 *Get a game*
 
-Response Content:
+Response:
 - id: string
 - name: string
 - imageUrl: string
@@ -119,8 +119,8 @@ Response Content:
 #### GET /games
 *Query for a game*
 
-Params:
-- query: string (the beggining of a games, e.g. CS will match CS:GO)
+Request:
+- query: string (the beginning of a games, e.g. CS will match CS:GO)
 Response Body:
 - [list of games]
 
@@ -128,7 +128,7 @@ Response Body:
 #### GET /user/{id}
 *Get user info*
 
-Response Content:
+Response:
 - username: string
 - age: number
 - bio: string
@@ -141,7 +141,7 @@ Response Content:
 #### PATCH /user/{id}
 *Set user info*
 
-Requries authentication.
+Requires authentication.
 
 Possible Request Content:
 - age: number
@@ -190,7 +190,7 @@ Request:
 #### POST /groups
 *Create a Group.*
 
-Request Content:
+Request:
 - creator: UserID
 - description: String
 - tags: [list of Tag IDs]
@@ -198,7 +198,7 @@ Request Content:
 #### GET /groups/{id}
 *Get a Group*
 
-Response Body:
+Response:
 - group: ID
 - creator: UserID
 - description: String
@@ -230,7 +230,7 @@ Request:
 #### GET /chats/{id}/messages
 *Get a chat messages*
 
-Params:
+Request:
 - limit: int *The maximum number of results to return (for pagination)*
 - offset: int *The index of the first returned result (for pagination)*
 
@@ -244,7 +244,7 @@ Response:
 *For searching posts, users, and groups*
 
 ### /search/posts
-Params:
+Request:
 - (optional) games: comma seperated string *E.g. CS:GO,Dota 2*
 - (optional) after: string with ISO time
 - (optional) requiredPlayers: num
@@ -258,13 +258,13 @@ Response:
 - array of [posts](#get-postsid)
 
 ### /search/users
-Params:
+Request:
 - (optional) username: string
 - (optional) olderThan: num *age*
-- (optional) games: comma seperated string *E.g. CS:GO,Dota 2*
-- (optional) tags: comma seperated string
+- (optional) games: comma separated string *E.g. CS:GO,Dota 2*
+- (optional) tags: comma separated string
 - (optional) text: string *text in bio*
-- sort: comma deliniated string with asc/desc *E.g. "time:asc,players:desc"*
+- sort: comma delineated string with asc/desc *E.g. "time:asc,players:desc"*
 - limit: int *The maximum number of results to return (for pagination)*
 - offset: int *The index of the first returned result (for pagination)*
 
@@ -272,13 +272,13 @@ Response:
 - array of [users](#get-userid)
 
 ### /search/groups
-Params:
+Request:
 - (optional) name: string
-- (optional) games: comma seperated string *E.g. CS:GO,Dota 2*
+- (optional) games: comma separated string *E.g. CS:GO,Dota 2*
 - (optional) minPlayers: num *the minimum amount of players in the group*
-- (optional) tags: comma seperated string
+- (optional) tags: comma separated string
 - (optional) text: string *text in bio*
-- sort: comma deliniated string with asc/desc *E.g. "time:asc,players:desc"*
+- sort: comma delineated string with asc/desc *E.g. "time:asc,players:desc"*
 - limit: int *The maximum number of results to return (for pagination)*
 - offset: int *The index of the first returned result (for pagination)*
 
@@ -295,7 +295,7 @@ Our database models, outlined bellow, will be implemented using Entity Framework
 ## Frontend
 - The website will be a SPA.
 - TODO views, pages, and urls.
-- TODO need to create acc management design to link to URL.
+- TODO need to create account management design to link to URL.
 
 ### URLS
 - [https://forcesunite.com/register](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
@@ -323,7 +323,7 @@ Our database models, outlined bellow, will be implemented using Entity Framework
 - Game (Post Title) Down-Arrow: Allows the user to hide and unhide the Game (Post Title) section.
 - Game (Post Title) label: Used to inform the user of the purpose of the Game (Post Title) textbox.
 - Game (Post Title) textbox: Used to set the title of the post, which is also the game the user wishes to gather people to play. It can also be used to 
-  search pre-existing games.
+  search preexisting games.
 - Game (Post Title) checkbox: Used to display the selected game to the user, so they can change the chosen game, if necessary.
 - Time Down-Arrow: Allows the user to hide and unhide the Time section.
 - Time label: Used to inform the user of the purpose of the Time radius buttons and Time entry textboxes.
@@ -361,4 +361,5 @@ Our database models, outlined bellow, will be implemented using Entity Framework
 ## Team Member Roles
 - jbytes1027: Backend
 - Evan: Chat/Backend
+- Ethan: Flex
 - TODO
