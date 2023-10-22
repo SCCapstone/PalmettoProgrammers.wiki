@@ -3,8 +3,6 @@
     - React for the frontend framework.
     - Vite for building.
     - npm for package management package management.
-    - [ ] TODO ui framework? bootstrap or another? tailwhind for css?
-        - see https://themesberg.com/blog/design/tailwind-css-vs-bootstrap
 - Backend
     - ASP.NET as the backend framework.
         - NuGet for package management.
