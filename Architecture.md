@@ -287,7 +287,7 @@ Response:
 
 ## Database
 Our database models, outlined bellow, will be implemented using Entity Framework Core. With EF Core migrations, we can effortlessly create and update the corresponding tables, ensuring our database structure aligns seamlessly with our application's evolving data model.
-
+![Capstone Diagrams](https://github.com/SCCapstone/PalmettoProgrammers/assets/70162138/c2b29675-93ab-4ae4-87a0-f0c083292193)
 [Capstone Diagrams.pdf](https://github.com/SCCapstone/PalmettoProgrammers/files/13062203/Capstone.Diagrams.pdf)
 
 
