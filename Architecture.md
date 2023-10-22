@@ -184,6 +184,7 @@ Response:
 *Update user account info*
 
 Request:
+- id: string
 - password: string
 
 ### /groups
