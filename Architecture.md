@@ -32,7 +32,7 @@ All are prefixed with /api
 
 Request Content:
 - game: GameID
-- title: String
+- title: string
 - (optional) scheduledFor: string (dateandtime ISO 8601)
 - (optional) description: String
 - (optional) tags: [list of Tag IDs]
@@ -43,10 +43,11 @@ Request Content:
 
 Response Body:
 - post: ID
+- title: string
 - creator: UserID
 - game: GameID
 - scheduledFor: string (dateandtime ISO 8601)
-- description: String
+- description: string
 - tags: [list of Tag IDs]
 - users: [list of UserID]
 - maxPlayers: Number
@@ -55,7 +56,7 @@ Response Body:
 #### DELETE /posts/{id}
 *Delete a Post*
 
-#### POST /posts/users/
+#### POST /posts/users/{id}
 *Add a user to a post*
 
 Request:
@@ -63,6 +64,9 @@ Request:
 
 #### DELETE /posts/users/{id}
 *Remove a user from a post*
+
+Request:
+- User: id
 
 ### /tags
 Note: Deleting be done (automatically) by the server, not the client.
@@ -110,6 +114,7 @@ Response Content:
 Response Content:
 - id: string
 - name: string
+- imageUrl: string
 
 #### GET /games
 *Query for a game*
