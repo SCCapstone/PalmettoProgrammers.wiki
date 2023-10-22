@@ -152,7 +152,7 @@ Possible Request Content:
 ### /accounts
 *Manage accounts*
 
-#### GET /accounts/auth
+#### POST /accounts/auth
 *Authenticate*
 
 Request:
@@ -180,7 +180,7 @@ Response:
 - id: string
 - username: string
 
-#### POST /accounts/{id}
+#### PATCH /accounts/{id}
 *Update user account info*
 
 Request:
