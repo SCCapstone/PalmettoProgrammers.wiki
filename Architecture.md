@@ -360,4 +360,5 @@ Our database models, outlined bellow, will be implemented using Entity Framework
 
 ## Team Member Roles
 - jbytes1027: Backend
+- Evan: Chat/Backend
 - TODO
