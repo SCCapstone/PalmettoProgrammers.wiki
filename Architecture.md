@@ -308,6 +308,7 @@ Our database models, outlined bellow, will be implemented using Entity Framework
 - [https://forcesunite.com/profile/FriendlyFred](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-page)
 - [https://forcesunite.com/create](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#create-page)
 - [https://forcesunite.com/chat/6](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#chat-page)
+- [https://forcesunite.com/profile/profile-settings](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#user-profile-settings)
 - TODO add parameters
 
 ### Views
