@@ -50,7 +50,12 @@ Here, users can view general information about a group of other users who share 
 <img width="426" alt="User Profile" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/384e155a-8960-4724-87b2-2674ccf0d934">
 <img width="427" alt="user profile 2" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/17d385fe-a415-49fb-8552-862146404f42">
 
-Here, users can view information about other users and themselves. Users can get to their own profile by clicking their avatar on our header. Users can view other user pages by clicking on usernames on tiles in our Discovery/Social pages. When viewing another profile, users will be given the options to send a message or a friend request. 
+Here, users can view information about other users and themselves. Users can get to their own profile by clicking their avatar on our header and then clicking "my profile" on the drop down menu. Users can view other user pages by clicking on usernames on tiles in our Discovery/Social pages. When viewing another profile, users will be given the options to send a message or a friend request. 
+
+# User Profile Settings
+<img width="514" alt="Profile Settings" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/77497641/c855ec9e-ce20-4550-ae30-e121765c2d55">
+
+Here, users can edit their profiles to display the information they want. To get to the profile settings, users click their avatar on our header and then click "edit profile" on the drop down menu. The user will be able to edit the following: profile picture, profile banner, age display, online status display, favorite games, and their "about me" section. To change their username or "about me" section, the user can click on the text boxes. The profile picture and banner image can be edited by clicking the images themselves. The display age, display online status, and favorite games can be edited by clicking the check boxes that reflect the user's preferences. 
 
 # Chat Page
 <img width="800" alt="Chat" src="https://github.com/SCCapstone/PalmettoProgrammers/assets/50090107/f3e3333f-fac1-4e02-be7d-49c33a05a895">
