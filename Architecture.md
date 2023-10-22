@@ -349,4 +349,5 @@ TODO
 - Clear Button: Sets the choices of the create post section back to default values.
 
 ## Team Member Roles
+- jbytes1027: Backend
 TODO
