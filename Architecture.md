@@ -295,8 +295,6 @@ Our database models, outlined bellow, will be implemented using Entity Framework
 
 ## Frontend
 - The website will be a SPA.
-- TODO views, pages, and urls.
-- TODO need to create account management design to link to URL.
 
 ### URLS
 - [https://forcesunite.com/register](https://github.com/SCCapstone/PalmettoProgrammers/wiki/Design#sign-up-page)
