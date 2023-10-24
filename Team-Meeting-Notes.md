@@ -361,3 +361,46 @@ Outcomes:
 - Azure has a docker. It might be easier to deploy that way.
 - Contact for coding during the break. Preferred nighttime for coding.
 - Evan might design the models and push it to the repo.
+
+
+# 10/23/2023
+Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
+
+Agenda:
+- Discuss sprints and source control milestone.
+
+Outcomes:
+
+- Start the project coding this week.
+- @vidal for the poc milestone. Get his approval for removing some of the issues.
+- Split it up and do sprints.
+- Sprint 1 starts today.
+- Set up header.
+- Create a signup and signin page.
+- Add email to signup page.
+- SPA-Single Page application. (Front end stuff)
+- We’ll use local databases for now and set up azure at the end.
+- One person could put it into azure at the end. 
+- Do we want to use vite? 
+- Npm run build
+- Use vite.
+- Switch from react script to vite.
+- Call api to make an account.
+- Sign in call api and save the token to local storage.
+- Talk to Prof. Vidal for the branch protection stuff.
+- We’ll use jwt tokens if we’re going to do the signin/up in the front end.
+- One person sign in and sign up.
+- Ethan’s doing the switching to vite.
+- James is doing the backend.
+- Jackson is doing the navigation.
+- Aaron Signin
+- Ethan Signup
+- Evan is doing the model/dbcontext and anything else to do with database stuff.
+- One-week sprints at first and then see how it goes.
+- Make a branch for what you’re working on and then make a merge request once you’ve finished.
+
