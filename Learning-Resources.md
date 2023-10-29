@@ -2,6 +2,9 @@ Resources that were helpful for learning.
 
 ## Frontend
 
+### Material UI
+- [Documentation for Components](https://mui.com/material-ui/react-container/)
+
 ## Backend
 
 ### Jwt
