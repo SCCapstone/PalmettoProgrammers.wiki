@@ -404,3 +404,44 @@ Outcomes:
 - One-week sprints at first and then see how it goes.
 - Make a branch for what you’re working on and then make a merge request once you’ve finished.
 
+# 11/1/2023
+Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
+
+Agenda:
+- Discuss sprints and Ethical, Legal, Security milestone.
+
+Outcomes:
+- Splitting into three sections.
+- Ethical
+- Legal
+- Security
+- We need to break down what we need to do each week, especially after this milestone.
+- Jackson has Ethical
+- Aaron has legal
+- Security has Evan
+- How members treat each other treat each other for ethical
+- Aaron will look into the material ui licensing.
+- We have a remove function for taking people off our site.
+- Think of privacy in terms of both ethical and legal.
+- For security would be age and location. Hash password into a database, so it’s not plaintext. Authenticated users can access their stuff. All user input shouldn’t be able to do SQL. https://owasp.org/www-project-top-ten/ 
+- Ethan and James can focus on coding this week.
+- Ethan is waiting on authentication.
+- James is working on authentication now he has to connect to the DB.
+- James will use JWT web tokens.
+- Careful on how we store the information in local storage for security issues.
+- **We’ll meet Monday at 6:00 pm from now on.**
+- Have the sprints down by Monday every week.
+- Removing issues for PoC that we won’t be doing for the actual PoC milestone, so we’re not dinged on our grades. 
+- Main things are chat, authentication, and searching.
+- Filtering and searching are going to be the hardest part.
+- Joining the chat for the post is just joining the chat that’s happening.
+- For learning the coding stuff, https://github.com/SCCapstone/PalmettoProgrammers/wiki/Learning-Resources 
+- https://capstone.cse.sc.edu/490syllabus/#you-must-write-code
+- Aaron will create a new issue and @instructors about the coding of JavaScript and C#.
+
+
