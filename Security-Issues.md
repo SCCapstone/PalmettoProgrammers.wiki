@@ -34,4 +34,4 @@ Automated attempts to guess user passwards poses a threat. To counter this, we w
 ## 3. Cross-Site Request Forgery (CSRF)
 
 CSRF attacks could trick users into performing unintended actions. However, with our use of stateless JWT tokens, this is not a concern to us. 
-https://learn.microsoft.com/en-us/aspnet/core/security/anti-request-forgery?view=aspnetcore-6.0#token-based-authentication-2
+https://learn.microsoft.com/en-us/aspnet/core/security/anti-request-forgery?view=aspnetcore-7.0#token-based-authentication-1
