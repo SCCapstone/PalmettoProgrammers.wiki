@@ -23,10 +23,10 @@ Depending on the state in the U.S. the handling of user data can vary. A good ex
 
 
 
-### Minimum User Age
+## Minimum User Age
 Minimum user age for our application must be 13, because there are laws that come into place for the handling of children’s information with “[website[s] or online service[s] directed to children](https://uscode.house.gov/view.xhtml?req=granuleid%3AUSC-prelim-title15-section6501&edition=prelim).” A child is classified as anyone under the age of 13, which sets our age minimum. A possible solution for having to get the parent or legal guardians’ agreement would be to collect their phone number. This is because the parents or guardians have the phones, and are unlikely to not check their child’s phones if the child is given one at an early age. While our site is not directed at children, it is understandable if some children would make their way to the site, as it is a gaming website. It is for this reason that it is advisable that we take precautions in the handling of children’s information.
 
-### User Agreement
+## User Agreement
 User agreement can contain, but is not limited to:
 - 	Installation and use rights.
 - 	Data collection and how the users’ personal data is processed.
@@ -36,7 +36,7 @@ User agreement can contain, but is not limited to:
 - 	Disclaimers or Warranties
 - 	Laws the users are not allowed to break with the application. For example, no pornography, extreme violence, and other adult or illegal content not mentioned.
 
-### Software Agreements used to create our software. 
+## Software Agreements used to create our software. 
 -	React, https://github.com/facebook/react/blob/main/LICENSE (It’s an MIT License) More information about the MIT License can be found here: https://www.tldrlegal.com/license/mit-license 
 -	VS Code, https://code.visualstudio.com/license
 -	VS Community 2022, https://visualstudio.microsoft.com/license-terms/vs2022-ga-community/
