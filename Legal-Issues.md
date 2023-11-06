@@ -42,4 +42,4 @@ https://www.tldrlegal.com/license/mit-license
 -	Material UI, https://github.com/mui/material-ui/blob/master/LICENSE, https://mui.com/legal/mui-x-eula/ 
 -	JSON Web Token, https://github.com/jsonwebtoken/jsonwebtoken.github.io/blob/master/LICENSE.txt 
 -	ASP.NET, https://github.com/dotnet/aspnetcore/blob/main/LICENSE.txt, https://www.microsoft.com/web/webpi/eula/aspnetcomponent_rtw_enu.htm
--       Vite, https://github.com/vitejs/vite/blob/main/LICENSE
+- Vite, https://github.com/vitejs/vite/blob/main/LICENSE
