@@ -29,7 +29,7 @@ To prevent XSS attacks, we strictly control input formats in our API. Only accep
 
 ## 2. Brute Force Attacks
 
-Automated attempts to guess user passwards poses a threat. To counter this, we will enforce strong password policies.
+Automated attempts to guess user passwords poses a threat. To counter this, we will enforce strong password policies.
 
 ## 3. Cross-Site Request Forgery (CSRF)
 
