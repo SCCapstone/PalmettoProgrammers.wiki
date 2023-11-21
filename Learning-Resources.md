@@ -24,3 +24,4 @@ Resources that were helpful for learning.
 
 ### Middleware
 - [Write custom ASP.NET Core middleware](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/middleware/write?view=aspnetcore-7.0)
+- [Custom Error Handling middleware](https://andrewlock.net/creating-a-custom-error-handler-middleware-function/#exception-handling-for-web-apis)
