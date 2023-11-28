@@ -445,3 +445,28 @@ Outcomes:
 - Aaron will create a new issue and @instructors about the coding of JavaScript and C#.
 
 
+# 11/27/2023
+Attendees:
+- Aaron
+- Ethan
+- Evan
+- Jackson
+- James
+
+Agenda:
+- Discuss sprints and PoC milestone.
+
+Outcomes:
+- Ethan- Sending, list, receiving chat. Make a different navigation bar for when you have an account and when you don’t.
+- Jackson- Searching on the front end and profile when you create an account should be displayed but not change anything yet. Jackson did post 
+  displaying.
+- Still need to display profile and posts
+- James-post discovery and list associated posts to the user.
+- Evan is going to be deploying the site to azure. Publish profile. 
+- Evan will give us the password after he creates the database.
+- Aaron – connect the posts creation to backend and User Profile.
+- James may do the post discovery or may need help on his depending on how things go.
+- Try to finish it by next Wednesday Dec 6th.
+- Meet up Monday Dec. 4th at 6:15 pm to see where we’re at.
+- https://github.com/SCCapstone/PalmettoProgrammers/issues/71#issuecomment-1775618236
+- https://github.com/SCCapstone/PalmettoProgrammers/milestone/9
