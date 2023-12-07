@@ -5,6 +5,9 @@ Resources that were helpful for learning.
 ### Material UI
 - [Documentation for Components](https://mui.com/material-ui/react-container/)
 
+### React
+- [State management](https://react.dev/learn/managing-state)
+
 ## Backend
 
 ### Jwt
