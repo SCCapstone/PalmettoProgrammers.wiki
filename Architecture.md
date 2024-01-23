@@ -1,5 +1,3 @@
-**Note: Outdated**
-
 ## Libraries and Frameworks
 - Frontend
     - React for the frontend framework.
@@ -26,6 +24,8 @@
 - Deploying the database will be done by Azure Database for PostgreSQL.
 
 ## Backend API Endpoints
+**Note: Generally Outdated**
+
 All are prefixed with /api
 
 ### /posts
