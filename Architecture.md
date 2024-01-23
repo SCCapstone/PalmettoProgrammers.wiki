@@ -1,4 +1,4 @@
-Note: Outdated
+**Note: Outdated**
 
 ## Libraries and Frameworks
 - Frontend
