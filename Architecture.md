@@ -1,3 +1,5 @@
+Note: Outdated
+
 ## Libraries and Frameworks
 - Frontend
     - React for the frontend framework.
