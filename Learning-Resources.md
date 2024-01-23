@@ -31,3 +31,6 @@ Resources that were helpful for learning.
 
 ### Linq
 - [LINQKit Predicate Builder](http://www.albahari.com/nutshell/predicatebuilder.aspx)
+
+### xUnit Testing
+- [Best Practices](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices)
