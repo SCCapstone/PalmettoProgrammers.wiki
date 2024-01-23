@@ -30,4 +30,4 @@ Resources that were helpful for learning.
 - [Custom Error Handling middleware](https://andrewlock.net/creating-a-custom-error-handler-middleware-function/#exception-handling-for-web-apis)
 
 ### Linq
-- [Predicate Builder](http://www.albahari.com/nutshell/predicatebuilder.aspx)
+- [LINQKit Predicate Builder](http://www.albahari.com/nutshell/predicatebuilder.aspx)
