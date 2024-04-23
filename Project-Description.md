@@ -1,5 +1,5 @@
 # Forces-Unite Website
-The Forces-Unite website is a platform designed to bring gamers together, form groups, and connect over their favorite gaming interests. 
+The Forces-Unite website is a platform designed to bring gamers together, chat, and connect over their favorite gaming interests. 
 
 # Goals
 The goals of the project are to:
