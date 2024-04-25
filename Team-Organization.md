@@ -22,7 +22,7 @@ Jackson: Tester
 *** 
 
 # Team Information
-Scheduled Meeting Times: Mondays, 10:00 AM
+Scheduled Meeting Times: Mondays, 6:00 PM
 
 Chat Service: Discord server
 
